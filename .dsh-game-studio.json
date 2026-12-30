@@ -1,0 +1,16 @@
+{
+  "tool": "dsh-game-studio",
+  "version": 1,
+  "games": {
+    "english-grammar-quest": {
+      "title": "英语语法闯关 · 四年级专项练习（一）",
+      "source": "30c8db5c9ae9bade",
+      "publishedAt": "2026-12-30T13:43:16.452Z",
+      "buildId": "f921f6d4bbf0",
+      "dimension": "2d",
+      "orientation": "portrait",
+      "cover": "english-grammar-quest/cover.jpg"
+    }
+  },
+  "wall": null
+}

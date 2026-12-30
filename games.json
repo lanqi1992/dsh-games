@@ -1,0 +1,19 @@
+{
+  "format": "dsh-games-feed",
+  "version": 1,
+  "name": "lanqi1992's games",
+  "author": "lanqi1992",
+  "updatedAt": "2026-12-30T13:43:16.452Z",
+  "games": [
+    {
+      "slug": "english-grammar-quest",
+      "title": "英语语法闯关 · 四年级专项练习（一）",
+      "url": "english-grammar-quest/",
+      "cover": "english-grammar-quest/cover.jpg",
+      "dimension": "2d",
+      "orientation": "portrait",
+      "publishedAt": "2026-12-30T13:43:16.452Z"
+    }
+  ],
+  "wall": null
+}

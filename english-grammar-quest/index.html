@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; media-src data: blob:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<title>英语语法闯关 · 四年级专项练习（一）</title>
+<style>html,body{margin:0;width:100%;height:100%;height:100dvh;overflow:hidden;background:#000;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;overscroll-behavior:none}canvas{display:block;width:100vw;height:100vh;height:100dvh;touch-action:none;outline:none;-webkit-tap-highlight-color:transparent}</style></head><body><canvas id="game" tabindex="0"></canvas>
+<script>window.addEventListener("keydown",function(e){if(e.key==="Escape")try{parent.postMessage({type:"dsh-wall-escape"},"*")}catch(_){}});window.GAME={"title":"英语语法闯关 · 四年级专项练习（一）","rules":{"pointsPerCorrect":10,"hintTokens":3},"slots":{"hero":{"tile":false,"custom":false}},"assets":{"hero":"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+CiAgPCEtLSBMaXR0bGUgcm91bmQgYWR2ZW50dXJlciwgZmFjaW5nIHRoZSB2aWV3ZXIuIEZsYXQgY2FydG9vbiwgZGFyayBvdXRsaW5lLiAtLT4KICA8IS0tIEdyb3VuZCBzaGFkb3cgLS0+CiAgPGVsbGlwc2UgY3g9IjEyOCIgY3k9IjIyOCIgcng9IjU4IiByeT0iMTYiIGZpbGw9IiMxZjRkMmUiIG9wYWNpdHk9IjAuMzUiLz4KICA8IS0tIEJhY2twYWNrIC0tPgogIDxyZWN0IHg9IjU2IiB5PSIxMjAiIHdpZHRoPSI0MCIgaGVpZ2h0PSI1MiIgcng9IjEyIiBmaWxsPSIjZThhMTNjIiBzdHJva2U9IiMyYjFiMTIiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxwYXRoIGQ9Ik01NiAxMzJoNDAiIHN0cm9rZT0iIzJiMWIxMiIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgPCEtLSBMZWdzIC0tPgogIDxyZWN0IHg9Ijg2IiB5PSIxNjgiIHdpZHRoPSIyNiIgaGVpZ2h0PSI0NCIgcng9IjEyIiBmaWxsPSIjMmY2YjRmIiBzdHJva2U9IiMyYjFiMTIiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxyZWN0IHg9IjEzNCIgeT0iMTY4IiB3aWR0aD0iMjYiIGhlaWdodD0iNDQiIHJ4PSIxMiIgZmlsbD0iIzJmNmI0ZiIgc3Ryb2tlPSIjMmIxYjEyIiBzdHJva2Utd2lkdGg9IjgiLz4KICA8IS0tIEJvb3RzIC0tPgogIDxyZWN0IHg9Ijc4IiB5PSIxOTgiIHdpZHRoPSI0MiIgaGVpZ2h0PSIyMiIgcng9IjEwIiBmaWxsPSIjN2E0YTJiIiBzdHJva2U9IiMyYjFiMTIiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxyZWN0IHg9IjEyOCIgeT0iMTk4IiB3aWR0aD0iNDIiIGhlaWdodD0iMjIiIHJ4PSIxMCIgZmlsbD0iIzdhNGEyYiIgc3Ryb2tlPSIjMmIxYjEyIiBzdHJva2Utd2lkdGg9IjgiLz4KICA8IS0tIEJvZHkgLS0+CiAgPHBhdGggZD0iTTc2IDk2YzAtMjYgMjAtNDYgNDYtNDZoMTJjMjYgMCA0NiAyMCA0NiA0NnY2MmMwIDIyLTE2IDQwLTM4IDQyaC0yOGMtMjItMi0zOC0yMC0zOC00MnoiIGZpbGw9IiNlODVkM2QiIHN0cm9rZT0iIzJiMWIxMiIgc3Ryb2tlLXdpZHRoPSI4Ii8+CiAgPCEtLSBCZWx0IC0tPgogIDxyZWN0IHg9Ijc2IiB5PSIxNTAiIHdpZHRoPSIxMDQiIGhlaWdodD0iMTQiIGZpbGw9IiMyYjFiMTIiLz4KICA8cmVjdCB4PSIxMTgiIHk9IjE0OCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE4IiByeD0iNCIgZmlsbD0iI2YyYzE0ZSIgc3Ryb2tlPSIjMmIxYjEyIiBzdHJva2Utd2lkdGg9IjYiLz4KICA8IS0tIFNjYXJmIGtub3QgLS0+CiAgPHBhdGggZD0iTTk2IDk4YzggOCAyMCAxMiAzMiAxMnMyNC00IDMyLTEybC0xMCAxOGMtNiA2LTE2IDgtMjIgOHMtMTYtMi0yMi04eiIgZmlsbD0iIzNmOGY1YSIgc3Ryb2tlPSIjMmIxYjEyIiBzdHJva2Utd2lkdGg9IjciLz4KICA8IS0tIEFybXMgLS0+CiAgPHJlY3QgeD0iNDQiIHk9IjEwOCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjU0IiByeD0iMTUiIGZpbGw9IiNlODVkM2QiIHN0cm9rZT0iIzJiMWIxMiIgc3Ryb2tlLXdpZHRoPSI4Ii8+CiAgPHJlY3QgeD0iMTgyIiB5PSIxMDgiIHdpZHRoPSIzMCIgaGVpZ2h0PSI1NCIgcng9IjE1IiBmaWxsPSIjZTg1ZDNkIiBzdHJva2U9IiMyYjFiMTIiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxjaXJjbGUgY3g9IjU5IiBjeT0iMTcwIiByPSIxNCIgZmlsbD0iI2Y3ZDlhOCIgc3Ryb2tlPSIjMmIxYjEyIiBzdHJva2Utd2lkdGg9IjgiLz4KICA8Y2lyY2xlIGN4PSIxOTciIGN5PSIxNzAiIHI9IjE0IiBmaWxsPSIjZjdkOWE4IiBzdHJva2U9IiMyYjFiMTIiIHN0cm9rZS13aWR0aD0iOCIvPgogIDwhLS0gSGVhZCAtLT4KICA8Y2lyY2xlIGN4PSIxMjgiIGN5PSI4MiIgcj0iNDIiIGZpbGw9IiNmN2Q5YTgiIHN0cm9rZT0iIzJiMWIxMiIgc3Ryb2tlLXdpZHRoPSI4Ii8+CiAgPCEtLSBFeWVzIC0tPgogIDxlbGxpcHNlIGN4PSIxMTIiIGN5PSI3OCIgcng9IjYiIHJ5PSI4IiBmaWxsPSIjMmIxYjEyIi8+CiAgPGVsbGlwc2UgY3g9IjE0NiIgY3k9Ijc4IiByeD0iNiIgcnk9IjgiIGZpbGw9IiMyYjFiMTIiLz4KICA8Y2lyY2xlIGN4PSIxMTQiIGN5PSI3NSIgcj0iMi40IiBmaWxsPSIjZmZmZmZmIi8+CiAgPGNpcmNsZSBjeD0iMTQ4IiBjeT0iNzUiIHI9IjIuNCIgZmlsbD0iI2ZmZmZmZiIvPgogIDwhLS0gQ2hlZWtzIC0tPgogIDxjaXJjbGUgY3g9Ijk4IiBjeT0iOTIiIHI9IjciIGZpbGw9IiNmMDhhNmUiIG9wYWNpdHk9IjAuOCIvPgogIDxjaXJjbGUgY3g9IjE1OCIgY3k9IjkyIiByPSI3IiBmaWxsPSIjZjA4YTZlIiBvcGFjaXR5PSIwLjgiLz4KICA8IS0tIE1vdXRoIC0tPgogIDxwYXRoIGQ9Ik0xMTggOTZjNCA1IDE2IDUgMjAgMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMmIxYjEyIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwhLS0gSGF0IC0tPgogIDxwYXRoIGQ9Ik04NCA2NmMwLTIwIDE2LTM2IDM2LTM2aDE2YzIwIDAgMzYgMTYgMzYgMzZ2MTRIODR6IiBmaWxsPSIjM2Y4ZjVhIiBzdHJva2U9IiMyYjFiMTIiIHN0cm9rZS13aWR0aD0iOCIvPgogIDxyZWN0IHg9Ijc4IiB5PSI3MiIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxNiIgcng9IjgiIGZpbGw9IiMyZjZiNGYiIHN0cm9rZT0iIzJiMWIxMiIgc3Ryb2tlLXdpZHRoPSI4Ii8+Cjwvc3ZnPgo="}};</script>
+<script>/* 英语语法闯关岛 · DSH Game Studio — 30 道语法题，逐题详解 */
+(function () {
+  'use strict';
+
+  var GAME = window.GAME || {};
+  var RULES = GAME.rules || {};
+  var QUESTIONS = [{"id":"f1","part":"fill","no":1,"instruction":"用所给单词的适当形式填空","stem":"My sister can <span class=\"blank\">______</span> English songs.","bank":"sing","answer":"sing","solution":"My sister can <b>sing</b> English songs.","zh":"我姐姐会唱英文歌。","point":"情态动词 can 后面接动词原形","why":"can 是情态动词，后面不管主语是谁，都要接动词原形。My sister 虽然是第三人称单数，但三单变化只影响一般现在时的实义动词，不影响 can 后面的 sing。","tip":"can + 动词原形，永远不变形。","hint":"can 后面的动词要用什么形式？","options":[{"t":"sing","ok":true},{"t":"sings","why":"can 后要用原形，不能因为 My sister 是三单就加 -s。"},{"t":"singing","why":"can 后不能接动词的 -ing 形式。"},{"t":"to sing","why":"can 后不能接 to do，直接跟动词原形。"}]},{"id":"f2","part":"fill","no":2,"instruction":"用所给单词的适当形式填空","stem":"I like <span class=\"blank\">______</span> cartoons in my free time.","bank":"draw","answer":"drawing","solution":"I like <b>drawing</b> cartoons in my free time.","zh":"我喜欢在空闲时间画卡通画。","point":"like doing sth —— 用动词 -ing 形式表示爱好","why":"like 表示“喜欢做某事”时，常用 like + 动词-ing（like doing sth），强调平时的兴趣爱好。draw 直接加 -ing 变成 drawing，字母 w 保留。like 后也可接 to do（like to draw），但本题选项里没有 to draw。","tip":"like / enjoy 后面常接动词 -ing 形式。","hint":"like 后面接动词的什么形式？看看选项里有没有 to do。","options":[{"t":"draw","why":"like 后不能直接接动词原形；要说 like drawing 或 like to draw，但选项里没有 to draw。"},{"t":"drawing","ok":true},{"t":"draws","why":"like 后不用三单形式；主语 I 也不是第三人称单数。"},{"t":"drew","why":"drew 是 draw 的过去式，句子说的是平时的爱好，不使用过去式。"}]},{"id":"f3","part":"fill","no":3,"instruction":"用所给单词的适当形式填空","stem":"Tom wants <span class=\"blank\">______</span> his grandma this weekend.","bank":"visit","answer":"to visit","solution":"Tom wants <b>to visit</b> his grandma this weekend.","zh":"汤姆这个周末想去拜访他的奶奶。","point":"want to do sth","why":"want 表示“想要做某事”时，结构是 want + to + 动词原形。主语 Tom 是第三人称单数，所以 want 加 -s；后面的 to visit 不变。","tip":"want / would like + to + 动词原形。","hint":"want 后面要接 to，还是直接接动词？","options":[{"t":"visit","why":"want 后不能直接接动词原形，要用 want to do。"},{"t":"to visit","ok":true},{"t":"visiting","why":"want 后不能接动词 -ing 形式。"},{"t":"visits","why":"主语三单的变化已经写在 wants 里，后面要接 to visit。"}]},{"id":"f4","part":"fill","no":4,"instruction":"用所给单词的适当形式填空","stem":"I try to <span class=\"blank\">______</span> my mum clean the room.","bank":"help","answer":"help","solution":"I try to <b>help</b> my mum clean the room.","zh":"我试着帮妈妈打扫房间。","point":"try to do sth；to 后接动词原形","why":"try to do sth 表示“努力、设法做某事”。句中已经有了 to，空处要填动词原形 help。help sb do sth 里，clean 也用原形。","tip":"to 后面接动词原形；help sb do sth 里的 do 也是原形。","hint":"空格前面已经有一个 to 了，to 后面接什么？","options":[{"t":"helps","why":"to 后要用动词原形，不能加 -s。"},{"t":"help","ok":true},{"t":"helping","why":"to 后不能接 -ing 形式。"},{"t":"to help","why":"前面已经有 to，再填 to help 就变成 try to to help 了。"}]},{"id":"f5","part":"fill","no":5,"instruction":"用所给单词的适当形式填空","stem":"He usually <span class=\"blank\">______</span> his hands before dinner.","bank":"wash","answer":"washes","solution":"He usually <b>washes</b> his hands before dinner.","zh":"他通常在晚饭前洗手。","point":"usually 用一般现在时；第三人称单数动词加 -es","why":"usually 表示经常性的习惯，用一般现在时。主语 He 是第三人称单数，wash 以 sh 结尾，加 -es 变成 washes。","tip":"以 s、x、ch、sh、o 结尾的三单动词，一般加 -es。","hint":"找一找信号词 usually；主语 He 是第几人称？","options":[{"t":"wash","why":"主语 He 是三单，一般现在时动词要变形。"},{"t":"washes","ok":true},{"t":"washing","why":"usually 表示习惯，用一般现在时，不是现在进行时。"},{"t":"washed","why":"washed 是过去式，和 usually 表示的习惯不一致。"}]},{"id":"f6","part":"fill","no":6,"instruction":"用所给单词的适当形式填空","stem":"Look! The girls <span class=\"blank\">______</span> in the hall.","bank":"dance","answer":"are dancing","solution":"Look! The girls <b>are dancing</b> in the hall.","zh":"看！那些女孩正在大厅里跳舞。","point":"现在进行时：be + 动词-ing","why":"Look! 提示动作正在发生，要用现在进行时。主语 The girls 是复数，be 动词用 are；dance 以不发音的 e 结尾，去 e 加 -ing 变成 dancing。","tip":"看到 Look! / Listen!，想想动作是不是正在发生。","hint":"Look! 说明动作正在发生，be 动词用单数还是复数？","options":[{"t":"dance","why":"缺少 be 动词，也没有用 -ing，不是现在进行时。"},{"t":"is dancing","why":"The girls 是复数，be 动词要用 are。"},{"t":"are dancing","ok":true},{"t":"dances","why":"主语是复数，一般现在时也不能用三单形式；这里说的是正在发生。"}]},{"id":"f7","part":"fill","no":7,"instruction":"用所给单词的适当形式填空","stem":"Let's <span class=\"blank\">______</span> basketball after school.","bank":"play","answer":"play","solution":"Let's <b>play</b> basketball after school.","zh":"我们放学后去打篮球吧。","point":"Let's + 动词原形","why":"Let's 是 Let us 的缩写，Let's do sth 表示“我们一起做某事吧”，后面跟动词原形 play。","tip":"Let's 后面直接跟动词原形，不加 to，也不加 -ing。","hint":"Let's 后面跟动词的什么形式？","options":[{"t":"plays","why":"Let's 后要用动词原形，不能加 -s。"},{"t":"play","ok":true},{"t":"playing","why":"Let's 后不能接动词 -ing 形式。"},{"t":"to play","why":"Let's 后不能接 to do。"}]},{"id":"f8","part":"fill","no":8,"instruction":"用所给单词的适当形式填空","stem":"Does your brother <span class=\"blank\">______</span> animals?","bank":"like","answer":"like","solution":"Does your brother <b>like</b> animals?","zh":"你哥哥喜欢动物吗？","point":"Does + 主语 + 动词原形？","why":"这是含实义动词的一般现在时一般疑问句。主语 your brother 是第三人称单数，句首用 Does；后面的动词要恢复原形 like，不能再用 likes，因为三单已经由 Does 表示了。","tip":"助动词 Does 一出现，后面的动词就回原形。","hint":"Does 已经用了，后面的 verb 要不要再加 -s？","options":[{"t":"likes","why":"句首已有 Does，后面要用原形 like。"},{"t":"like","ok":true},{"t":"liking","why":"一般疑问句里不用 -ing 形式。"},{"t":"to like","why":"does 后面要接动词原形，不是 to do。"}]},{"id":"f9","part":"fill","no":9,"instruction":"用所给单词的适当形式填空","stem":"Yaoyao would like to <span class=\"blank\">______</span> a fruit salad.","bank":"make","answer":"make","solution":"Yaoyao would like to <b>make</b> a fruit salad.","zh":"瑶瑶想做一份水果沙拉。","point":"would like to do sth","why":"would like to do sth 表示“想要做某事”，to 后面接动词原形 make。would like 后面也可以接名词，如 would like a fruit salad。","tip":"would like + to do / 名词。","hint":"would like to 后面接动词的什么形式？","options":[{"t":"makes","why":"to 后要接动词原形，不能加 -s。"},{"t":"making","why":"to 后不能接 -ing 形式。"},{"t":"to make","why":"句中已经有了 to，再填 to make 就重复了。"},{"t":"make","ok":true}]},{"id":"f10","part":"fill","no":10,"instruction":"用所给单词的适当形式填空","stem":"There isn't <span class=\"blank\">______</span> milk in the bottle.","bank":"some","answer":"any","solution":"There isn't <b>any</b> milk in the bottle.","zh":"瓶子里没有牛奶。","point":"some 与 any：否定句常用 any","why":"There isn't 是否定句，否定句中通常用 any 表示“一些”。milk 是不可数名词，any 可以修饰不可数名词。","tip":"肯定句常用 some，否定句和疑问句常用 any（礼貌请求时例外）。","hint":"isn't 是否定，some 要变成什么？","options":[{"t":"some","why":"isn't 是否定句，some 一般用于肯定句。"},{"t":"any","ok":true},{"t":"many","why":"many 修饰可数名词复数，milk 是不可数名词。"},{"t":"a","why":"milk 不可数，不能用 a；而且句意是“没有牛奶”。"}]},{"id":"f11","part":"fill","no":11,"instruction":"用所给单词的适当形式填空","stem":"Shenshen enjoys <span class=\"blank\">______</span> to music.","bank":"listen","answer":"listening","solution":"Shenshen enjoys <b>listening</b> to music.","zh":"深深喜欢听音乐。","point":"enjoy doing sth","why":"enjoy 后接动词的 -ing 形式，enjoy doing sth 表示“喜欢、享受做某事”。listen 直接加 -ing 变为 listening；enjoys 里的 -s 只表示主语三单，后面的 listening 不变。","tip":"enjoy + 动词-ing。","hint":"enjoy 后面接 listen 的什么形式？","options":[{"t":"listen","why":"enjoy 后不能直接接动词原形。"},{"t":"listening","ok":true},{"t":"listens","why":"主语三单的变化已写在 enjoys 上，后面用 listening。"},{"t":"to listen","why":"enjoy 后常用 doing，不能接 to do。"}]},{"id":"f12","part":"fill","no":12,"instruction":"用所给单词的适当形式填空","stem":"Tom <span class=\"blank\">______</span> like to <span class=\"blank\">______</span> his grandma.","bank":"would / visit","answer":"would；visit","solution":"Tom <b>would</b> like to <b>visit</b> his grandma.","zh":"汤姆想去拜访他的奶奶。","point":"would like to do sth 的两个空","why":"固定搭配 would like to do sth 表示“想要做某事”。would 是情态动词，不随主语 Tom 变三单；like 后面的 to 已经给出，所以第二个空用动词原形 visit。","tip":"would like to do = 想要做；would 不随主语变形。","hint":"would 会跟着 Tom 变三单吗？like 后面的 to 已经给好了。","options":[{"t":"would；visit","ok":true},{"t":"would；visits","why":"to 后接动词原形，不能用 visits。"},{"t":"will；visit","why":"will like to visit 表示“会喜欢去拜访”，和“想要去拜访”的 would like to do 不同。"},{"t":"would；to visit","why":"like 后已经有 to，第二空直接填 visit 即可。"}]},{"id":"f13","part":"fill","no":13,"instruction":"用所给单词的适当形式填空","stem":"They play football <span class=\"blank\">______</span> a week after school.","bank":"two","answer":"twice","solution":"They play football <b>twice</b> a week after school.","zh":"他们放学后每周踢两次足球。","point":"频率表达：twice a week","why":"表示“两次”用 twice，“每周两次”就是 twice a week。two 是基数词“二”，second 是序数词“第二”。表示次数：一次 once，两次 twice，三次及以上用“基数词 + times”。","tip":"一次 once，两次 twice，三次 three times。","hint":"“两次”用英语怎么说？不是 two times 哦。","options":[{"t":"two","why":"two 不能直接放在 a week 前表示频率。"},{"t":"twice","ok":true},{"t":"second","why":"second 是“第二”，不表示“两次”。"},{"t":"twos","why":"没有这样的频率表达。"}]},{"id":"f14","part":"fill","no":14,"instruction":"用所给单词的适当形式填空","stem":"Alice should <span class=\"blank\">______</span> the umbrella back on time.","bank":"give","answer":"give","solution":"Alice should <b>give</b> the umbrella back on time.","zh":"爱丽丝应该按时把雨伞还回来。","point":"should + 动词原形","why":"should 是情态动词，后面接动词原形 give，没有人称变化。give ... back 表示“归还”。","tip":"should / can / must / may 后都接动词原形。","hint":"should 后面接动词原形，还是三单形式？","options":[{"t":"gives","why":"should 后要用动词原形，不能加 -s。"},{"t":"give","ok":true},{"t":"giving","why":"should 后不能接 -ing 形式。"},{"t":"to give","why":"should 后直接接动词原形，不加 to。"}]},{"id":"f15","part":"fill","no":15,"instruction":"用所给单词的适当形式填空","stem":"We enjoy <span class=\"blank\">______</span> cartoons.","bank":"watch","answer":"watching","solution":"We enjoy <b>watching</b> cartoons.","zh":"我们喜欢看卡通片。","point":"enjoy doing sth","why":"enjoy 后接动词的 -ing 形式，watch 直接加 -ing 得到 watching，不用双写 t。","tip":"enjoy + 动词-ing。","hint":"enjoy 后面用 watch 的什么形式？","options":[{"t":"watch","why":"enjoy 后不能直接接动词原形。"},{"t":"watching","ok":true},{"t":"watches","why":"主语 We 不是三单，而且 enjoy 后要接 -ing 形式。"},{"t":"to watch","why":"enjoy 后不接 to do。"}]},{"id":"r1","part":"rewrite","no":1,"instruction":"改为同义句","stem":"I have no storybooks.","answer":"I don't have any storybooks.","solution":"I don't have any <b>storybooks</b>.","zh":"我没有故事书。","point":"have no = don't have any","why":"“have no + 名词”表示“没有……”。I 是主语，一般现在时的否定用 don't；no 改成 not any，所以是 don't have any storybooks。storybooks 保持复数。","tip":"no = not any。","hint":"把 no 换成 not any，别忘了给 have 借个助动词。","options":[{"t":"I don't have any storybooks.","ok":true},{"t":"I don't have some storybooks.","why":"否定句中 some 通常要改成 any。"},{"t":"I have any storybooks.","why":"any 表示“一些”时常用在否定句或疑问句中，不能这样直接改成肯定句。"},{"t":"I didn't have storybooks.","why":"didn't 是一般过去时，原句 have 是一般现在时，时态不一致。"}]},{"id":"r2","part":"rewrite","no":2,"instruction":"改为同义句","stem":"Xiaopu has no crayons.","answer":"Xiaopu doesn't have any crayons.","solution":"Xiaopu doesn't have any <b>crayons</b>.","zh":"小普没有蜡笔。","point":"has no = doesn't have any","why":"主语 Xiaopu 是第三人称单数，一般现在时的否定要借助 doesn't；has 要还原成 have，no 改成 not any → doesn't have any crayons。","tip":"has → doesn't have；doesn't 后用动词原形。","hint":"主语 Xiaopu 是三单，助动词用 doesn't；has 也要变回原形。","options":[{"t":"Xiaopu doesn't have any crayons.","ok":true},{"t":"Xiaopu doesn't has any crayons.","why":"doesn't 后要用原形 have，不能用 has。"},{"t":"Xiaopu don't have any crayons.","why":"主语 Xiaopu 是三单，要用 doesn't。"},{"t":"Xiaopu has not any crayons.","why":"实义动词 have 的否定要借助 doesn't have，不能写成 has not any。"}]},{"id":"r3","part":"rewrite","no":3,"instruction":"对划线部分提问","stem":"I have soya milk for breakfast <u>twice a week</u>.","answer":"How often do you have soya milk for breakfast?","solution":"How often do you have soya milk for breakfast?","zh":"你早餐多久喝一次豆奶？","point":"对频率提问：How often","why":"划线部分 twice a week 表示频率，用 How often 提问。原句主语 I 在问句中变成 you；一般现在时实义动词 have 的疑问句要借助动词 do，后面用动词原形 have。","tip":"How often + do/does + 主语 + 动词原形 ...?","hint":"划线部分回答的是“多久一次”，用哪个疑问词？主语 I 变 you，助动词用 do。","options":[{"t":"How often do you have soya milk for breakfast?","ok":true},{"t":"How long do you have soya milk for breakfast?","why":"How long 问“多久、多长”，不是问频率。"},{"t":"How much soya milk do you have for breakfast?","why":"How much 问数量“多少”，划线部分不是数量。"},{"t":"What time do you have soya milk for breakfast?","why":"What time 问“几点”，不是“多久一次”。"}]},{"id":"r4","part":"rewrite","no":4,"instruction":"改为否定句","stem":"He would like to watch cartoons.","answer":"He wouldn't like to watch cartoons.","alt":"也可以写成：He would not like to watch cartoons.","solution":"He wouldn't like to watch cartoons.","zh":"他不想看动画片。","point":"would like 的否定：would not / wouldn't","why":"含 would like 的句子变否定，在 would 后加 not：would not like，缩写为 wouldn't like。后面的 to watch cartoons 不变。不要借用 doesn't，因为 would 是情态动词。","tip":"否定词 not 放在 would 后：wouldn't like to do。","hint":"否定词 not 加在 would 后面，还是 like 后面？","options":[{"t":"He wouldn't like to watch cartoons.","ok":true},{"t":"He doesn't like to watch cartoons.","why":"意思变成“他不喜欢看动画片”，而且丢掉了 would，结构和意思都变了。"},{"t":"He wouldn't like watching cartoons.","why":"would like 后要接 to do，应该说 wouldn't like to watch。"},{"t":"He would not likes to watch cartoons.","why":"would not 后要用动词原形 like，不能加 -s。"}]},{"id":"r5","part":"rewrite","no":5,"instruction":"改为否定句","stem":"They are running on the sports field.","answer":"They aren't running on the sports field.","alt":"也可以写成：They are not running on the sports field.","solution":"They aren't running on the sports field.","zh":"他们没有在运动场上跑步。","point":"现在进行时的否定：be + not + doing","why":"原句是现在进行时。变否定时在 be 动词 are 后加 not → are not，缩写为 aren't；running 保持不变。","tip":"进行时否定：am / is / are + not + 动词-ing。","hint":"原句有 are running，否定只要在 are 后面加 not。","options":[{"t":"They aren't running on the sports field.","ok":true},{"t":"They don't running on the sports field.","why":"don't 后不能接 running；而且原句是进行时。"},{"t":"They aren't run on the sports field.","why":"are not 后要接动词 -ing，应该是 running。"},{"t":"They don't run on the sports field.","why":"这是一般现在时的否定，没有保留原句的现在进行时。"}]},{"id":"r6","part":"rewrite","no":6,"instruction":"对划线部分提问","stem":"She visits her grandparents <u>once a month</u>.","answer":"How often does she visit her grandparents?","solution":"How often does she visit her grandparents?","zh":"她多久去看望一次祖父母？","point":"How often + does + 动词原形","why":"划线部分 once a month 表示频率，用 How often 提问。原句 visits 是第三人称单数，疑问句要借助 does，再把 visits 还原为 visit；主语 she 不变。","tip":"How often does + 三单主语 + 动词原形 ...?","hint":"先选 How often，再用 does 帮三单主语提问；visits 要变回什么？","options":[{"t":"How often does she visit her grandparents?","ok":true},{"t":"How often she visits her grandparents?","why":"缺少助动词 does，语序也不对。"},{"t":"How long does she visit her grandparents?","why":"How long 问时长“持续多久”，不是“多久一次”。"},{"t":"How often do she visit her grandparents?","why":"she 是第三人称单数，要用 does，不是 do。"}]},{"id":"r7","part":"rewrite","no":7,"instruction":"改为否定句","stem":"I would like to have some orange juice.","answer":"I wouldn't like to have any orange juice.","alt":"也可以写成：I would not like to have any orange juice.","solution":"I wouldn't like to have any orange juice.","zh":"我不想喝橙汁。","point":"would like 的否定 + some 变 any","why":"would 后加 not → would not，缩写为 wouldn't。否定句中 some 通常改成 any，所以用 have any orange juice；to have 不变。","tip":"否定句里：wouldn't like to do + any。","hint":"在 would 后加 not 变否定；别忘了 some 在否定句里要变。","options":[{"t":"I wouldn't like to have any orange juice.","ok":true},{"t":"I don't like to have some orange juice.","why":"丢掉了 would，意思变了；而且 some 没有改成 any。"},{"t":"I wouldn't like to have some orange juice.","why":"否定句中 some 要改成 any。"},{"t":"I wouldn't like having any orange juice.","why":"would like 后要接 to do，不是 doing。"}]},{"id":"r8","part":"rewrite","no":8,"instruction":"改为一般疑问句","stem":"Peter often watches TV in the evening.","answer":"Does Peter often watch TV in the evening?","solution":"Does Peter often watch TV in the evening?","zh":"彼得经常在晚上看电视吗？","point":"一般现在时的一般疑问句 + 三单 Does","why":"主语 Peter 是第三人称单数，句首用 Does；后面的 watches 要还原成原形 watch。often 放在主语后、实义动词前。","tip":"Does + 三单主语 + 动词原形 ...?（often 放主语后）","hint":"Peter 是三单，句首用 Does；watches 要变回什么？","options":[{"t":"Does Peter often watch TV in the evening?","ok":true},{"t":"Does Peter often watches TV in the evening?","why":"Does 后要用动词原形 watch。"},{"t":"Do Peter often watch TV in the evening?","why":"Peter 是三单，要用 Does。"},{"t":"Is Peter often watch TV in the evening?","why":"一般现在时的疑问句用 Does，不用 Is；Is 后也不能接动词原形。"}]},{"id":"r9","part":"rewrite","no":9,"instruction":"改为否定句","stem":"I have some nice stickers.","answer":"I don't have any nice stickers.","solution":"I don't have any <b>nice stickers</b>.","zh":"我没有漂亮的贴纸。","point":"一般现在时否定：don't have any","why":"主语 I 的一般现在时否定用 don't，后面接动词原形 have；否定句中 some 改成 any，nice stickers 不变。","tip":"否定句：don't + 动词原形；some → any。","hint":"主语是 I，否定借助 don't；some 也要变。","options":[{"t":"I don't have any nice stickers.","ok":true},{"t":"I don't have some nice stickers.","why":"否定句中 some 要改为 any。"},{"t":"I have not some nice stickers.","why":"实义动词 have 的否定要用 don't have，不用 have not。"},{"t":"I am not have any nice stickers.","why":"have 是实义动词，否定要借助 do，不能加 be 动词。"}]},{"id":"r10","part":"rewrite","no":10,"instruction":"改为否定句","stem":"Shenshen should tell the truth.","answer":"Shenshen shouldn't tell the truth.","alt":"也可以写成：Shenshen should not tell the truth.","solution":"Shenshen shouldn't tell the truth.","zh":"深深不应该说出真相。","point":"情态动词 should 的否定：should not / shouldn't + 动词原形","why":"在 should 后加 not → should not，缩写为 shouldn't；后面的动词仍用原形 tell。不要用 doesn't，也不能改成 tells 或 to tell。","tip":"情态动词否定：情态动词 + not + 动词原形。","hint":"should 是情态动词，否定直接加 not，不用 doesn't。","options":[{"t":"Shenshen shouldn't tell the truth.","ok":true},{"t":"Shenshen doesn't should tell the truth.","why":"否定应直接在 should 后加 not，不用 doesn't。"},{"t":"Shenshen shouldn't tells the truth.","why":"shouldn't 后要用动词原形 tell。"},{"t":"Shenshen should not to tell the truth.","why":"情态动词 should 后直接跟动词原形，不加 to。"}]},{"id":"r11","part":"rewrite","no":11,"instruction":"改为一般疑问句","stem":"I would like to eat cakes.","answer":"Would you like to eat cakes?","solution":"Would you like to eat cakes?","zh":"你想吃蛋糕吗？","point":"would like 的一般疑问句","why":"把 would 提到句首，主语 I 改成 you，后面的 like to eat cakes 不变，句末加问号。","tip":"Would + 主语 + like to do ...?","hint":"把 would 放到句首；问对方时 I 要变成 you。","options":[{"t":"Would you like to eat cakes?","ok":true},{"t":"Would you like eat cakes?","why":"would like 后要接 to do，不能省略 to。"},{"t":"Do you would like to eat cakes?","why":"已有情态动词 would，不能再用 do；把 would 提前即可。"},{"t":"Would you like to eating cakes?","why":"to 后要用动词原形 eat，不是 eating。"}]},{"id":"r12","part":"rewrite","no":12,"instruction":"对划线部分提问","stem":"Shenshen eats a sandwich for lunch <u>three times a week</u>.","answer":"How often does Shenshen eat a sandwich for lunch?","solution":"How often does Shenshen eat a sandwich for lunch?","zh":"深深多久吃一次三明治当午餐？","point":"How often 提问频率 + does + 动词原形","why":"划线部分 three times a week 表示频率 → How often。Shenshen 是第三人称单数，用 does，eats 还原为 eat；a sandwich for lunch 不变。","tip":"How often + does + 主语 + 动词原形 ...?","hint":"three times a week 是频率；主语 Shenshen 是三单，用 does。","options":[{"t":"How often does Shenshen eat a sandwich for lunch?","ok":true},{"t":"How often do Shenshen eat a sandwich for lunch?","why":"Shenshen 是三单，要用 does。"},{"t":"How often does Shenshen eats a sandwich for lunch?","why":"does 后动词用原形 eat。"},{"t":"How many does Shenshen eat a sandwich for lunch?","why":"How many 问“多少”，不能用来问频率。"}]},{"id":"r13","part":"rewrite","no":13,"instruction":"改为 How 引导的感叹句","stem":"The leaves are yellow in autumn.","answer":"How yellow the leaves are in autumn!","solution":"How yellow the leaves are in autumn!","zh":"秋天的叶子多黄啊！","point":"How + 形容词 + 主语 + be 动词!","why":"感叹句用 How 修饰形容词 yellow，结构是 How + 形容词 + 主语 + be 动词 ...! 所以是 How yellow the leaves are in autumn! 主语 the leaves 要放在 are 前面。","tip":"How + 形容词 + 主语 + be!；What + (a/an) + 形容词 + 名词!","hint":"How 后面紧跟形容词 yellow，然后才是 the leaves are。","options":[{"t":"How yellow the leaves are in autumn!","ok":true},{"t":"How yellow are the leaves in autumn!","why":"感叹句要把主语 the leaves 放在形容词后、are 前。"},{"t":"What yellow the leaves are in autumn!","why":"What 修饰名词；这里 yellow 是形容词，应用 How。"},{"t":"How the leaves are yellow in autumn!","why":"How 要直接跟形容词，不能放在主语后面。"}]},{"id":"r14","part":"rewrite","no":14,"instruction":"改为一般疑问句","stem":"They would like to go shopping.","answer":"Would they like to go shopping?","solution":"Would they like to go shopping?","zh":"他们想去购物吗？","point":"would like 的一般疑问句","why":"把 would 提到句首，后面 they like to go shopping 的顺序不变，句末加问号。","tip":"Would + 主语 + like to do ...?","hint":"would 提到句首，其他部分照抄。","options":[{"t":"Would they like to go shopping?","ok":true},{"t":"Would they like going shopping?","why":"would like 后要用 to do，不是 doing。"},{"t":"Do they would like to go shopping?","why":"已有 would，不能再用 do；把 would 提前即可。"},{"t":"Would they likes to go shopping?","why":"would 后动词用原形 like，不能加 -s。"}]},{"id":"r15","part":"rewrite","no":15,"instruction":"改为一般疑问句","stem":"We would like to have a picnic in the park.","answer":"Would you like to have a picnic in the park?","solution":"Would you like to have a picnic in the park?","zh":"你们想去公园野餐吗？","point":"would like 的一般疑问句 + 人称变化","why":"把 would 提到句首；原句主语 We 在问对方时变成 you；其余 like to have a picnic in the park 不变，句末加问号。","tip":"问对方时，第一人称 we 要改成 you。","hint":"would 提前；We 变 you。","options":[{"t":"Would you like to have a picnic in the park?","ok":true},{"t":"Would we like to have a picnic in the park?","why":"问对方时，We 要变成 you。"},{"t":"Would you like having a picnic in the park?","why":"would like 后接 to do，不是 doing。"},{"t":"Do you would like to have a picnic in the park?","why":"已有 would，不能再用 do；把 would 提到句首。"}]}];
+  var CSS = "\nhtml.quiz-mode, html.quiz-mode body { height:auto !important; min-height:100% !important; overflow-x:hidden !important; overflow-y:auto !important; background:#dcebe2 !important; }\nhtml.quiz-mode, html.quiz-mode body { box-sizing:border-box; }\nhtml.quiz-mode body { margin:0; color:#173f3a; font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",\"Noto Sans SC\",system-ui,-apple-system,sans-serif; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }\n#app { box-sizing:border-box; position:relative; width:100%; max-width:480px; min-height:100dvh; margin:0 auto; padding:18px 16px 30px; overflow:hidden; background:#fbf3e0; background-image:radial-gradient(rgba(43,108,93,.10) 1px,transparent 1.1px), radial-gradient(circle at 100% 0%,rgba(255,188,69,.22),transparent 32%), linear-gradient(#fbf3e0,#fbf4e3); background-size:22px 22px,auto,auto; }\n#app::before { content:\"\"; position:absolute; top:-80px; right:-90px; width:270px; height:270px; border-radius:50%; background:radial-gradient(circle,rgba(255,205,95,.26),rgba(255,205,95,0) 70%); pointer-events:none; }\n#app *, #app *::before, #app *::after { box-sizing:border-box; }\n#app h1,#app h2,#app h3,#app h4,#app p { margin:0; }\n#app button { appearance:none; -webkit-appearance:none; border:0; background:none; font:inherit; color:inherit; cursor:pointer; padding:0; text-align:left; }\n#app button:disabled { cursor:default; }\n#app img { display:block; max-width:100%; }\n#app button:focus-visible, #app summary:focus-visible { outline:3px solid rgba(22,143,124,.35); outline-offset:2px; }\n.screen { position:relative; z-index:1; animation:fadeUp .28s ease both; }\n.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }\n\n/* ---- shared bits ---- */\n.topline { display:flex; align-items:center; justify-content:space-between; gap:10px; padding-top:2px; }\n.brand { display:flex; align-items:center; gap:9px; font-size:12px; font-weight:800; letter-spacing:.015em; color:#49695f; line-height:1.3; }\n.brandmark { display:grid; place-items:center; flex:none; width:30px; height:30px; border-radius:10px; background:#18796c; color:#fff8e6; font-size:12px; font-weight:900; box-shadow:0 3px 0 #0d584e; letter-spacing:-.03em; }\n.iconbtn { display:grid; place-items:center; flex:none; width:40px; height:40px; border-radius:50%; background:#fffaf0; border:1.5px solid #e3d5b7; box-shadow:0 3px 0 #e7dcc4; font-size:18px; line-height:1; }\n.iconbtn:active { transform:translateY(2px); box-shadow:none; }\n.iconbtn.small { width:35px; height:35px; font-size:15px; }\n.eyebrow { font-size:10.5px; font-weight:800; letter-spacing:.07em; color:#907a5d; line-height:1.4; }\n\n/* ---- home ---- */\n.herozone { height:159px; position:relative; display:flex; justify-content:center; align-items:flex-end; margin-top:2px; }\n.heroglow { position:absolute; left:50%; bottom:-8px; transform:translateX(-50%); width:228px; height:145px; border-radius:50%; background:radial-gradient(ellipse at center,rgba(255,201,89,.43) 0%,rgba(255,232,168,.22) 40%,rgba(255,255,255,0) 72%); }\n.mascot { position:relative; z-index:1; width:143px; height:143px; object-fit:contain; filter:drop-shadow(0 12px 10px rgba(57,99,77,.17)); animation:floaty 4.6s ease-in-out infinite; }\n.speech { position:absolute; left:calc(50% + 31px); top:13px; z-index:2; max-width:127px; background:#fffdf6; border:1.5px solid #e2d3b2; border-radius:18px 18px 18px 4px; padding:8px 10px; font-size:11.5px; line-height:1.45; color:#506961; box-shadow:0 5px 14px rgba(94,110,76,.10); transform:rotate(2deg); }\n.speech b { color:#0f766e; font-size:12px; }\n.spark { position:absolute; color:#e3a63b; font-weight:900; opacity:.85; pointer-events:none; }\n.sp1 { left:21px; top:28px; font-size:18px; transform:rotate(-15deg); }\n.sp2 { right:8px; top:9px; font-size:14px; color:#78b7a2; }\n.sp3 { left:45px; bottom:19px; font-size:20px; color:#efb245; transform:rotate(12deg); }\n.sp4 { left:23px; top:78px; font-size:15px; color:#4f9e8d; font-family:Georgia,serif; font-style:italic; letter-spacing:-.05em; opacity:.7; transform:rotate(-9deg); }\n.wordmark { font-size:45px; line-height:1.05; font-weight:900; letter-spacing:-.055em; color:#183f3c; white-space:nowrap; }\n.wordmark span { color:#0f766e; }\n.lede { font-size:14px; line-height:1.55; color:#5d746c; font-weight:650; margin-top:7px; }\n.statrow { display:grid; grid-template-columns:repeat(3,1fr); margin-top:15px; padding:11px 3px; background:rgba(255,252,243,.90); border:1.5px solid #e8dabf; border-radius:20px; box-shadow:0 5px 0 rgba(112,96,62,.06),0 10px 24px rgba(73,89,63,.06); }\n.stat { text-align:center; border-left:1px solid #ebdfca; }\n.stat:first-child { border-left:0; }\n.stat b { display:block; font-size:24px; line-height:1.15; font-weight:900; color:#164f47; letter-spacing:-.02em; }\n.stat span { display:block; margin-top:2px; font-size:11px; color:#7a887f; font-weight:650; }\n.home-cta { margin-top:14px; }\n.btn { display:flex; justify-content:center; align-items:center; gap:8px; position:relative; width:100%; min-height:56px; padding:12px 18px; border-radius:18px; font-size:18px; line-height:1.3; font-weight:850; transition:transform .12s ease, box-shadow .12s ease; }\n.btn.primary { color:#fffdf2; background:linear-gradient(180deg,#218f7d,#0f756a); box-shadow:0 5px 0 #0a5c53,0 13px 24px rgba(16,102,92,.17); }\n.btn.primary:active { transform:translateY(3px); box-shadow:0 2px 0 #0a5c53; }\n.btn.secondary { color:#285a52; background:#fffaf0; border:1.5px solid #dccba8; box-shadow:0 4px 0 #e3d5bb; font-size:16px; }\n.btn.secondary:active { transform:translateY(3px); box-shadow:0 1px 0 #e3d5bb; }\n.btn + .btn { margin-top:11px; }\n.btn .btn-arrow { position:absolute; right:19px; top:50%; transform:translateY(-50%); font-size:23px; font-weight:400; line-height:1; opacity:.85; }\n.btn .btn-mini { margin-left:4px; background:rgba(16,115,104,.08); color:#176e62; padding:3px 7px; border-radius:999px; font-size:10px; font-weight:750; white-space:nowrap; }\n.chapterrow { display:flex; gap:8px; margin-top:13px; }\n.chapter { flex:1; display:flex; align-items:center; gap:7px; padding:8px 9px; background:rgba(255,252,243,.72); border:1px dashed #dccba8; border-radius:14px; font-size:11.5px; font-weight:750; color:#685b45; white-space:nowrap; }\n.chapter i { display:grid; place-items:center; flex:none; width:23px; height:23px; border-radius:50%; background:#f4e6c9; color:#886833; font-style:normal; font-size:12px; font-weight:800; }\n.chapter span { margin-left:auto; color:#9a8a70; font-size:10px; font-weight:600; }\n.homefoot { margin-top:14px; text-align:center; font-size:11.5px; line-height:1.65; color:#8b8677; }\n\n/* ---- play header / progress ---- */\n.playwrap { padding-top:2px; }\n.playhead { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }\n.playname { margin-top:3px; font-size:17px; line-height:1.3; font-weight:900; color:#153e3a; letter-spacing:-.01em; }\n.hudright { display:flex; align-items:center; gap:6px; flex:none; }\n.scorepill { padding:7px 10px; border-radius:999px; background:#fff8e8; border:1.5px solid #e9d5aa; color:#5b4b30; font-size:12.5px; line-height:1.1; font-weight:900; white-space:nowrap; }\n.progressrow { display:flex; align-items:center; gap:10px; margin-top:12px; }\n.progress { flex:1; height:9px; border-radius:999px; background:#e9dcc4; overflow:hidden; border:1px solid rgba(104,84,46,.08); }\n.progress i { display:block; height:100%; border-radius:999px; background:linear-gradient(90deg,#efb64d,#16917c); transition:width .25s ease; }\n.progressnum { min-width:50px; text-align:right; font-size:11.5px; font-weight:800; color:#6c7f73; }\n\n/* ---- question ---- */\n.qcard { margin-top:13px; padding:15px 16px 14px; background:rgba(255,253,247,.96); border:1.5px solid #e7d9bd; border-radius:22px; box-shadow:0 12px 26px rgba(72,93,78,.08); }\n.qmeta { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:11.5px; font-weight:750; color:#8a7961; }\n.tag { padding:4px 8px; border-radius:99px; background:#f4ead5; color:#7a5f35; font-size:11px; white-space:nowrap; }\n.qnum { white-space:nowrap; }\n.qtext { margin-top:10px; font-family:Georgia,\"Times New Roman\",serif; font-size:21px; line-height:1.48; font-weight:600; color:#173f3b; letter-spacing:-.004em; overflow-wrap:anywhere; }\n.qtext .blank { display:inline-block; min-width:54px; border-bottom:2.5px solid #baa77f; color:#cf712b; text-align:center; line-height:1.2; }\n.qtext .bank { margin-left:2px; font-family:\"PingFang SC\",\"Microsoft YaHei\",sans-serif; font-size:15px; font-weight:700; color:#987f55; white-space:nowrap; }\n.qtext u { text-decoration-color:#e4a24c; text-decoration-thickness:2.5px; text-underline-offset:4px; color:#a7561d; font-weight:700; }\n.qinstr { margin-top:7px; font-size:13px; line-height:1.5; color:#617671; font-weight:600; }\n.optionlist { display:flex; flex-direction:column; gap:9px; margin-top:12px; }\n.opt { display:flex; align-items:center; gap:11px; width:100%; min-height:54px; padding:10px 12px; background:#fffdf7; border:1.5px solid #e3d8c2; border-radius:16px; box-shadow:0 3px 0 #e8dfcd; color:#224744; font-size:17px; line-height:1.35; font-weight:700; transition:transform .12s ease, border-color .12s ease, background .12s ease; }\n.opt:active { transform:translateY(2px); box-shadow:none; }\n.opt .letter { display:grid; place-items:center; flex:none; width:28px; height:28px; border-radius:50%; background:#eaf3ee; color:#2d6e60; font-size:13px; font-weight:900; }\n.opt .otext { flex:1; min-width:0; overflow-wrap:anywhere; }\n.opt .oarrow { flex:none; color:#b4a98e; font-size:20px; font-weight:400; }\n.opt.long { font-size:15.5px; line-height:1.42; min-height:56px; padding:10px 12px; font-weight:650; }\n.opt.long .otext { font-weight:650; }\n.hintzone { margin-top:12px; }\n.hintbtn { display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1.5px dashed #d7b46e; border-radius:12px; background:#fff8e6; color:#96611c; font-size:13px; line-height:1.4; font-weight:750; }\n.hintbtn span { font-size:11px; color:#a8977c; font-weight:600; }\n.hintbox { padding:12px 14px; border:1px solid #ebc874; border-radius:15px; background:#fff1c9; color:#724b12; font-size:14px; line-height:1.55; }\n.hintlabel { display:block; margin-bottom:2px; font-size:10.5px; font-weight:800; letter-spacing:.05em; color:#9b6d22; }\n.hintused { font-size:12px; color:#998c7a; padding:5px 1px; }\n.footnote { margin-top:14px; text-align:center; font-size:11.5px; line-height:1.6; color:#998f7c; }\n\n/* ---- feedback ---- */\n.resultband { display:flex; align-items:center; gap:12px; margin-top:14px; padding:16px 15px; border-radius:22px; position:relative; overflow:hidden; animation:popIn .3s ease both; }\n.resultband.good { background:linear-gradient(135deg,#def3e4,#c9ebd4); border:1.5px solid #a7d6b9; }\n.resultband.bad { background:linear-gradient(135deg,#fff1cd,#ffe4a9); border:1.5px solid #e9c26d; }\n.resicon { display:grid; place-items:center; flex:none; width:50px; height:50px; border-radius:50%; background:#fffdf5; font-size:25px; font-weight:900; box-shadow:0 4px 11px rgba(65,92,70,.12); }\n.resultband.good .resicon { color:#18805d; }\n.resultband.bad .resicon { color:#bd7e25; }\n.resbody { min-width:0; flex:1; }\n.reseyebrow { font-size:10px; font-weight:850; letter-spacing:.06em; color:#4b7362; }\n.resultband.bad .reseyebrow { color:#946619; }\n.resbody h2 { margin-top:2px; font-size:21px; line-height:1.25; font-weight:900; color:#183f38; letter-spacing:-.02em; }\n.ressub { margin-top:3px; font-size:11.5px; line-height:1.4; color:#4d655d; font-weight:650; }\n.respts { flex:none; align-self:flex-start; font-size:15px; font-weight:900; color:#1a785a; }\n.resultband.bad .respts { color:#b17c28; }\n.recap { margin-top:12px; }\n.qtext-recap { font-size:18px; line-height:1.45; }\n.answerline { display:flex; gap:11px; align-items:flex-start; margin-top:12px; padding:13px 15px; border-radius:18px; background:#174f47; color:#fff8dd; }\n.answerline .alabel { flex:none; padding-top:2px; font-size:10.5px; font-weight:800; letter-spacing:.06em; opacity:.72; white-space:nowrap; }\n.answerline strong { font-size:19px; line-height:1.4; font-weight:850; overflow-wrap:anywhere; letter-spacing:.005em; }\n.altnote { margin-top:6px; padding:0 3px; font-size:12px; line-height:1.55; color:#788470; }\n.fullsent { margin-top:12px; padding:12px 14px; border-radius:15px; background:#fffaf0; border:1px solid #e8dcc4; }\n.fullsent .fslabel { display:block; margin-bottom:2px; font-size:10.5px; font-weight:800; letter-spacing:.05em; color:#9a8567; }\n.fullsent p { font-family:Georgia,\"Times New Roman\",serif; font-size:17px; line-height:1.5; font-weight:600; color:#244e46; }\n.fullsent b { color:#bd5c22; }\n.expcard { margin-top:12px; padding:16px; background:rgba(255,253,247,.97); border:1.5px solid #e5d7bb; border-radius:22px; box-shadow:0 12px 26px rgba(72,93,78,.07); }\n.zh { display:flex; gap:8px; align-items:baseline; padding:10px 12px; background:#f5efdf; border-radius:12px; font-size:13.5px; line-height:1.55; color:#58695e; }\n.zh .zlabel { flex:none; font-size:10px; font-weight:800; letter-spacing:.05em; color:#9d865e; }\n.glabel { margin-top:16px; font-size:10.5px; font-weight:800; letter-spacing:.06em; color:#1a7a69; }\n.gpoint { margin-top:3px; font-size:19px; line-height:1.4; font-weight:850; color:#164f46; }\n.subhead { margin-top:16px; font-size:11px; font-weight:850; letter-spacing:.04em; color:#9b7b4d; }\n.why { margin-top:5px; font-size:14.5px; line-height:1.76; color:#304f4a; }\n.optcheck { display:flex; gap:8px; padding:9px 0; border-top:1px dashed #eaddc6; }\n.optcheck:first-of-type { border-top:0; }\n.optcheck:last-of-type { border-bottom:1px dashed #eaddc6; }\n.ocheck { flex:none; width:18px; padding-top:1px; font-size:15px; font-weight:900; text-align:center; }\n.optcheck.good .ocheck { color:#1a8d6b; }\n.optcheck.bad .ocheck { color:#c1ae8e; }\n.ocbody { flex:1; min-width:0; }\n.ocline { display:flex; flex-wrap:wrap; align-items:center; gap:5px 6px; }\n.ocline b { font-size:13.5px; line-height:1.45; font-weight:800; color:#25524a; overflow-wrap:anywhere; }\n.optcheck.bad .ocline b { color:#56685e; font-weight:650; }\n.ocbody p { margin-top:2px; font-size:12.5px; line-height:1.55; color:#6a7c71; }\n.obadge { display:inline-block; padding:2px 6px; border-radius:99px; font-size:9.5px; line-height:1.5; font-weight:800; white-space:nowrap; }\n.obadge.ok { background:#dff2e6; color:#167557; }\n.obadge.me { background:#ffe7a8; color:#8e5a1c; }\n.memory { margin-top:15px; padding:11px 13px; border-radius:14px; background:#eaf6ee; border:1px solid #bedecb; color:#1e604d; font-size:13px; line-height:1.55; }\n.memory .mlabel { display:block; margin-bottom:2px; font-size:10px; font-weight:850; letter-spacing:.06em; color:#3b826b; }\n.nextbtn { margin-top:15px; }\n.afterfoot { margin-top:9px; text-align:center; font-size:11px; color:#968e7b; }\n\n/* ---- level summary ---- */\n.levelcard { margin-top:17px; padding:22px 18px 18px; text-align:center; background:rgba(255,252,243,.96); border:1.5px solid #e5d5b5; border-radius:24px; box-shadow:0 12px 26px rgba(72,93,78,.09); position:relative; overflow:hidden; animation:popIn .3s ease both; }\n.levelcard::before { content:\"\"; position:absolute; top:-70px; left:50%; transform:translateX(-50%); width:230px; height:170px; background:radial-gradient(ellipse,rgba(255,196,75,.28),transparent 70%); pointer-events:none; }\n.levelicon { position:relative; font-size:49px; line-height:1; margin-bottom:6px; }\n.levelcard .eyebrow { position:relative; }\n.levelcard h2 { position:relative; margin-top:5px; font-size:29px; line-height:1.25; font-weight:900; letter-spacing:-.035em; color:#143f38; }\n.levelname { margin-top:4px; font-size:13px; color:#7a6d54; font-weight:700; }\n.lvlchips { display:flex; justify-content:center; gap:7px; margin-top:16px; }\n.lvlchip { width:52px; padding:5px 2px 4px; border-radius:11px; border:1px solid #e4d6bb; background:#fffdf5; }\n.lvlchip span { display:block; font-size:11px; font-weight:800; line-height:1.4; }\n.lvlchip .lvlno { color:#8b7b62; }\n.lvlchip .lvlmark { font-size:15px; }\n.lvlchip.ok { background:#edf8f0; border-color:#b7dfc6; }\n.lvlchip.ok .lvlmark { color:#19845f; }\n.lvlchip.miss { background:#fff3d6; border-color:#eac67e; }\n.lvlchip.miss .lvlmark { color:#b77a1f; }\n.levelnumbers { display:flex; justify-content:center; gap:36px; margin-top:18px; }\n.levelnumbers b { display:block; font-size:29px; line-height:1.2; font-weight:900; color:#17564a; letter-spacing:-.02em; }\n.levelnumbers span { display:block; margin-top:2px; font-size:10.5px; color:#7e8d80; font-weight:650; }\n.levelnote { margin:12px auto 17px; max-width:300px; font-size:12.5px; line-height:1.65; color:#6d7e72; }\n\n/* ---- final ---- */\n.finalhero { height:146px; display:flex; justify-content:center; align-items:center; position:relative; }\n.finalmascot { width:138px; height:138px; object-fit:contain; animation:floaty 4.6s ease-in-out infinite; filter:drop-shadow(0 12px 10px rgba(57,99,77,.16)); }\n.fstar { position:absolute; color:#dea02d; font-size:21px; font-weight:900; }\n.fs1 { left:30px; top:22px; transform:rotate(-15deg); }\n.fs2 { right:31px; top:35px; font-size:15px; color:#61aa94; }\n.fs3 { right:59px; bottom:21px; font-size:16px; color:#e4a43b; }\n.fs4 { left:56px; bottom:30px; font-size:14px; color:#74b4a0; }\n.finaleyebrow { text-align:center; font-size:10.5px; font-weight:850; letter-spacing:.08em; color:#97784b; }\n.finaltitle { margin-top:4px; text-align:center; font-size:42px; line-height:1.12; font-weight:900; letter-spacing:-.05em; color:#173f3a; }\n.finalsub { margin-top:5px; text-align:center; font-size:13px; line-height:1.55; color:#647970; }\n.scoreboard { display:flex; align-items:center; gap:12px; margin-top:15px; padding:13px 12px; background:rgba(255,251,241,.96); border:1.5px solid #e6d7b8; border-radius:22px; box-shadow:0 8px 18px rgba(75,89,63,.06); }\n.ring { flex:none; width:128px; height:128px; padding:9px; border-radius:50%; background:conic-gradient(#178875 0% 60%, #e7dcc7 60% 100%); }\n.ringin { display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; height:100%; border-radius:50%; background:#fffdf5; }\n.ringin span { font-size:10px; line-height:1.4; color:#7b8c7e; font-weight:700; }\n.ringin strong { font-size:37px; line-height:1.05; letter-spacing:-.04em; color:#114f45; font-weight:900; }\n.finlist { flex:1; display:grid; grid-template-columns:1fr 1fr; gap:7px; }\n.finitem { padding:8px 7px; border-radius:12px; background:#f8f2e2; }\n.finitem span { display:block; font-size:10.5px; color:#7b8677; font-weight:700; line-height:1.4; }\n.finitem strong { display:block; font-size:17px; line-height:1.3; color:#1c4b42; font-weight:900; }\n.finitem small { font-size:10.5px; font-weight:600; color:#8a9a88; }\n.ratingbar { display:flex; align-items:center; gap:11px; margin-top:12px; padding:13px 14px; border-radius:18px; background:#f1ead9; border:1px dashed #d9c59e; }\n.ratingbadge { display:grid; place-items:center; flex:none; width:48px; height:48px; border-radius:50%; background:linear-gradient(145deg,#e8b656,#d6912c); color:#fffaf0; font-size:25px; font-weight:900; font-family:Georgia,serif; box-shadow:0 3px 0 #b37e2a; }\n.ratingbar .rlabel { font-size:10px; letter-spacing:.05em; font-weight:800; color:#8c7554; }\n.ratingbar h3 { margin-top:1px; font-size:18px; line-height:1.3; font-weight:900; color:#214e44; }\n.ratingbar p { margin-top:2px; font-size:11.5px; line-height:1.45; color:#7b7768; }\n.reviewbox { margin-top:12px; padding:13px 14px; background:#fff6e0; border:1.5px solid #eccb89; border-radius:18px; }\n.rbhead { display:flex; align-items:center; gap:6px; font-size:13px; font-weight:850; color:#725613; }\n.rbcount { margin-left:auto; padding:2px 8px; border-radius:99px; background:#f7dfab; font-size:10.5px; color:#8c621a; }\n.wrongchips { display:flex; flex-wrap:wrap; gap:6px; margin-top:8px; }\n.wrongchip { padding:4px 8px; border-radius:8px; background:#fffaf0; border:1px solid #e6d3ae; font-size:11px; font-weight:700; color:#735d3d; }\n.reviewbox .btn { min-height:46px; margin-top:10px; font-size:14px; }\n.perfectbox { margin-top:12px; padding:13px 14px; border-radius:18px; background:#e8f5ed; border:1px solid #b8dcc7; font-size:12.5px; line-height:1.55; color:#2e6551; }\n.textbtn { display:block; width:100%; margin:15px auto 0; text-align:center; font-size:12px; font-weight:700; color:#73877c; text-decoration:underline; text-underline-offset:3px; }\n.final .btn { margin-top:11px; }\n.finalactions { margin-top:14px; }\n\n/* ---- manual ---- */\n.manualhead { display:flex; align-items:center; gap:10px; padding-top:2px; }\n.manualtitlewrap { min-width:0; }\n.manualh1 { margin-top:2px; font-size:27px; line-height:1.2; font-weight:900; letter-spacing:-.035em; color:#153f3a; }\n.manualbadge { margin-left:auto; font-size:27px; }\n.mtabs { display:flex; gap:4px; margin:14px 0 9px; padding:4px; border-radius:14px; background:rgba(236,224,201,.62); }\n.mtab { flex:1; padding:8px 3px; border-radius:10px; color:#6b7a70; font-size:11.5px; line-height:1.25; font-weight:800; text-align:center; }\n.mtab small { display:block; margin-top:1px; font-size:10px; font-weight:700; color:#978767; }\n.mtab.active { background:#fffdf5; color:#125f55; box-shadow:0 3px 8px rgba(61,67,47,.10); }\n.mtab.active small { color:#3f8474; }\n.mhintrow { display:flex; justify-content:space-between; align-items:flex-start; gap:8px; margin:8px 2px 10px; }\n.mnote { font-size:11.5px; line-height:1.45; color:#8d7d63; }\n.mtools { display:flex; flex:none; gap:8px; }\n.mtools button { font-size:11px; line-height:1.5; font-weight:750; color:#157064; text-decoration:underline; text-underline-offset:2px; white-space:nowrap; }\n.mlist { display:flex; flex-direction:column; gap:9px; }\n.mcard { overflow:hidden; border:1.4px solid #e7d7b8; border-radius:16px; background:rgba(255,253,247,.95); box-shadow:0 4px 0 rgba(129,107,64,.05); }\n.mcard summary { display:flex; align-items:flex-start; gap:9px; padding:12px 12px 11px; list-style:none; cursor:pointer; }\n.mcard summary::-webkit-details-marker { display:none; }\n.mnum { display:grid; place-items:center; flex:none; width:26px; height:26px; margin-top:1px; border-radius:9px; background:#eef6ef; color:#1b7a6c; font-size:12px; font-weight:900; }\n.msumtext { flex:1; min-width:0; }\n.mlabel { display:block; font-size:9.5px; font-weight:800; line-height:1.4; letter-spacing:.04em; color:#9a7f54; }\n.mqtext { display:block; margin-top:3px; font-family:Georgia,\"Times New Roman\",serif; font-size:15px; line-height:1.42; font-weight:600; color:#254c46; overflow-wrap:anywhere; }\n.mqtext .blank { display:inline-block; min-width:37px; border-bottom:2px solid #b7aa8b; color:#b66a2c; text-align:center; }\n.mqtext .bank { font-family:\"PingFang SC\",\"Microsoft YaHei\",sans-serif; font-size:11.5px; color:#a4824b; font-weight:700; }\n.mqtext u { text-decoration-color:#d79448; text-decoration-thickness:2px; text-underline-offset:3px; color:#a25d26; }\n.mchev { margin-top:3px; font-size:18px; line-height:1; color:#b5a485; transition:transform .2s ease; }\n.mcard[open] .mchev { transform:rotate(180deg); }\n.mbody { padding:0 13px 14px; border-top:1px dashed #e6dabf; }\n.manswer { display:flex; flex-direction:column; gap:2px; margin-top:12px; padding:10px 12px; border-radius:12px; background:#174f47; color:#fff9e4; }\n.manswer span { font-size:9.5px; font-weight:800; letter-spacing:.06em; opacity:.66; }\n.manswer strong { font-size:16px; line-height:1.45; font-weight:850; overflow-wrap:anywhere; }\n.malt { margin-top:6px; font-size:11px; line-height:1.5; color:#7a8678; }\n.mfull { margin-top:10px; font-family:Georgia,\"Times New Roman\",serif; font-size:14px; line-height:1.5; color:#31554d; }\n.mfull b { color:#bf5e24; }\n.mzh { margin-top:7px; font-size:12.5px; line-height:1.6; color:#6d7c71; }\n.mblock h3 { margin-top:16px; font-size:11.5px; font-weight:900; letter-spacing:.05em; color:#9b7b4d; }\n.mblock p { margin-top:4px; font-size:13px; line-height:1.68; color:#385650; }\n.mpoint { font-weight:850; color:#164f46 !important; }\n.mmemory { margin-top:12px; padding:10px 11px; border-radius:12px; background:#ecf7f0; border:1px solid #c1ddcc; font-size:12.5px; line-height:1.6; color:#1e614e; }\n.mmemory b { display:block; margin-bottom:2px; font-size:9.5px; font-weight:850; letter-spacing:.05em; color:#3b826b; }\n.mhintline { margin-top:10px; padding-top:10px; border-top:1px dashed #e6dabf; font-size:12px; line-height:1.55; color:#8b7d65; }\n.emptybox { margin-top:16px; padding:44px 20px; text-align:center; background:rgba(255,252,243,.9); border:1.5px dashed #dcc9a5; border-radius:20px; }\n.emptybox .eicon { display:block; margin-bottom:8px; font-size:44px; }\n.emptybox h3 { font-size:20px; font-weight:900; color:#2a554b; }\n.emptybox p { margin-top:7px; font-size:13px; line-height:1.75; color:#728176; }\n.manualstart { margin-top:18px; }\n.manualfoot { margin-top:15px; text-align:center; font-size:11px; color:#958c79; line-height:1.6; }\n\n@keyframes floaty { 0%,100% { transform:translateY(0) rotate(-1deg); } 50% { transform:translateY(-7px) rotate(1deg); } }\n@keyframes fadeUp { from { opacity:0; transform:translateY(7px); } to { opacity:1; transform:none; } }\n@keyframes popIn { from { opacity:0; transform:scale(.97); } to { opacity:1; transform:scale(1); } }\n\n@media (min-width:520px) {\n  html.quiz-mode body { padding:22px 0; }\n  #app { border-radius:30px; box-shadow:0 28px 80px rgba(40,78,64,.19); min-height:calc(100dvh - 44px); }\n}\n@media (prefers-reduced-motion:reduce) {\n  .screen,.mascot,.finalmascot,.resultband,.levelcard { animation:none !important; }\n  .progress i,.mchev { transition:none !important; }\n}\n\n.optreview > .optcheck:first-child { border-top:0; }\n.optreview > .optcheck:last-child { border-bottom:1px dashed #eaddc6; }\n.mbody .optreview { margin-top:2px; }\n";
+  var TOTAL = QUESTIONS.length;
+  var PER_LEVEL = 5;
+  var POINTS = Number(RULES.pointsPerCorrect) > 0 ? Number(RULES.pointsPerCorrect) : 10;
+  var HINT_RULE = Number(RULES.hintTokens);
+  var START_HINTS = isFinite(HINT_RULE) ? Math.max(0, HINT_RULE) : 3;
+  var HERO_SRC = (GAME.assets && GAME.assets.hero) || 'assets/hero.svg';
+  var AUTO_DELAY = Number(RULES.autoplayDelayMs) || 0;
+  var AUTO_STOP_SCREEN = RULES.autoplayStopScreen || '';
+  var START_SCREEN_RULE = RULES.startScreen || '';
+  var START_MANUAL_TAB = RULES.manualTab || 'fill';
+  var START_MANUAL_OPEN = !!RULES.manualOpenAll;
+  var AUTO_STOP_AT = Number(RULES.autoplayStopAt) || 0;
+  var AUTO_SCROLL_BOTTOM = !!RULES.autoplayScrollBottom;
+  var AUTO_PICK_WRONG = !!RULES.autoplayPickWrong;
+  var LETTERS = 'ABCD';
+  var GOOD_WORDS = ['太棒啦！', '漂亮！', '答对啦！', '好眼力！', '漂亮，就是这个！'];
+
+  var LEVEL_META = [
+    { name: '词形变身 ①', part: 'fill' },
+    { name: '词形变身 ②', part: 'fill' },
+    { name: '词形变身 ③', part: 'fill' },
+    { name: '句型改造 ①', part: 'rewrite' },
+    { name: '句型改造 ②', part: 'rewrite' },
+    { name: '句型改造 ③', part: 'rewrite' }
+  ];
+  var LEVELS = LEVEL_META.map(function (m, i) {
+    return { name: m.name, part: m.part, start: i * PER_LEVEL, end: Math.min(TOTAL, (i + 1) * PER_LEVEL) };
+  });
+  var PART_NAME = { fill: '词形填空', rewrite: '句型改写' };
+  var PART_LONG = { fill: '一、用所给单词的适当形式填空', rewrite: '二、按要求改写句子' };
+
+  var S = {
+    screen: 'home',
+    phase: 'title',
+    started: false,
+    finished: false,
+    q: 0,
+    score: 0,
+    hintsLeft: START_HINTS,
+    hintShown: false,
+    results: [],
+    orders: [],
+    streak: 0,
+    bestStreak: 0,
+    manualTab: 'fill',
+    manualReturn: 'home',
+    manualAnchor: null,
+    muted: false,
+    fps: 60,
+    lastAutoAt: 0
+  };
+  for (var si = 0; si < TOTAL; si++) S.results[si] = null;
+
+  var app = null;
+  var audioCtx = null;
+
+  function curQ() { return QUESTIONS[S.q]; }
+  function levelOf(i) { return Math.floor(i / PER_LEVEL); }
+  function answeredCount() { var n = 0; for (var i = 0; i < TOTAL; i++) if (S.results[i]) n++; return n; }
+  function correctCount() { var n = 0; for (var i = 0; i < TOTAL; i++) if (S.results[i] && S.results[i].ok) n++; return n; }
+  function wrongIndices() { var a = []; for (var i = 0; i < TOTAL; i++) if (S.results[i] && !S.results[i].ok) a.push(i); return a; }
+  function scoreRound(n) { return Math.round(n * 100) / 100; }
+
+  function shuffled(n) {
+    var a = [];
+    for (var i = 0; i < n; i++) a.push(i);
+    for (var j = n - 1; j > 0; j--) {
+      var k = Math.floor(Math.random() * (j + 1));
+      var t = a[j]; a[j] = a[k]; a[k] = t;
+    }
+    return a;
+  }
+
+  /* ---------- sound ---------- */
+  function ensureAudio() {
+    if (audioCtx) return audioCtx;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return null;
+      audioCtx = new AC();
+      if (audioCtx.state === 'suspended') {
+        var p = audioCtx.resume();
+        if (p && p.catch) p.catch(function () {});
+      }
+    } catch (e) { audioCtx = null; }
+    return audioCtx;
+  }
+  function tone(freq, dur, vol, type, delay, slide) {
+    if (!audioCtx || S.muted) return;
+    try {
+      var t0 = audioCtx.currentTime + (delay || 0);
+      var o = audioCtx.createOscillator();
+      var g = audioCtx.createGain();
+      o.type = type || 'sine';
+      o.frequency.setValueAtTime(freq, t0);
+      if (slide) o.frequency.exponentialRampToValueAtTime(Math.max(30, slide), t0 + dur);
+      g.gain.setValueAtTime(0.0001, t0);
+      g.gain.exponentialRampToValueAtTime(vol || 0.04, t0 + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(t0); o.stop(t0 + dur + 0.03);
+    } catch (e) {}
+  }
+  function sfx(kind) {
+    if (S.muted) return;
+    if (!ensureAudio()) return;
+    if (kind === 'correct') {
+      tone(523, 0.12, 0.04, 'sine', 0); tone(659, 0.13, 0.04, 'sine', 0.08); tone(784, 0.18, 0.04, 'sine', 0.16);
+    } else if (kind === 'wrong') {
+      tone(220, 0.18, 0.035, 'triangle', 0, 150);
+    } else if (kind === 'start') {
+      tone(392, 0.1, 0.025, 'sine', 0); tone(523, 0.1, 0.025, 'sine', 0.08); tone(659, 0.14, 0.025, 'sine', 0.16);
+    } else if (kind === 'hint') {
+      tone(880, 0.08, 0.025, 'sine', 0); tone(1040, 0.11, 0.02, 'sine', 0.06);
+    } else if (kind === 'win') {
+      tone(523, 0.14, 0.04, 'sine', 0); tone(659, 0.14, 0.04, 'sine', 0.11); tone(784, 0.14, 0.04, 'sine', 0.22); tone(1046, 0.3, 0.045, 'sine', 0.33);
+    } else if (kind === 'tab') {
+      tone(660, 0.05, 0.02, 'sine', 0);
+    }
+  }
+
+  function soundBtn(cls) {
+    return '<button type="button" class="iconbtn soundbtn ' + (cls || '') + '" data-action="sound" aria-label="' + (S.muted ? '打开声音' : '关闭声音') + '">' + (S.muted ? '🔇' : '🔊') + '</button>';
+  }
+  function heroTag(cls) {
+    return '<img class="' + cls + '" src="' + HERO_SRC + '" alt="语法小精灵">';
+  }
+  function screen(name, inner) {
+    return '<div class="screen screen-' + name + '">' + inner + '</div>';
+  }
+
+  /* ---------- home ---------- */
+  function renderHome() {
+    var inner =
+      '<div class="topline"><div class="brand"><span class="brandmark">Aa</span><span>四年级英语 · 专项练习（一）</span></div>' + soundBtn('') + '</div>' +
+      '<div class="herozone">' +
+        '<span class="spark sp1">✦</span><span class="spark sp2">✦</span><span class="spark sp3">＋</span><span class="spark sp4">Aa</span>' +
+        '<span class="heroglow"></span>' + heroTag('mascot') +
+        '<div class="speech">Hi！我是<br><b>语法小精灵</b><br>一起闯关吧！</div>' +
+      '</div>' +
+      '<h1 class="wordmark">语法<span>闯关岛</span></h1>' +
+      '<p class="lede">把 30 道易错题，变成你的拿手好戏。</p>' +
+      '<div class="statrow">' +
+        '<div class="stat"><b>30</b><span>道题目</span></div>' +
+        '<div class="stat"><b>6</b><span>个小关</span></div>' +
+        '<div class="stat"><b>30</b><span>个详解</span></div>' +
+      '</div>' +
+      '<div class="home-cta">' +
+        '<button type="button" class="btn primary" data-action="start"><span>开始闯关</span><span class="btn-arrow">→</span></button>' +
+        '<button type="button" class="btn secondary" data-action="manual" data-tab="fill"><span>📖 答案详解手册</span><span class="btn-mini">30 题详解</span></button>' +
+      '</div>' +
+      '<div class="chapterrow">' +
+        '<div class="chapter"><i>一</i>词形填空<span>15 题</span></div>' +
+        '<div class="chapter"><i>二</i>句型改写<span>15 题</span></div>' +
+      '</div>' +
+      '<p class="homefoot">答对 +' + POINTS + ' 分 · ' + START_HINTS + ' 次小提示 · 每道题都有语法拆解<br>「语法点 → 为什么 → 选项分析 → 记忆口诀」</p>';
+    return screen('home', inner);
+  }
+
+  /* ---------- header ---------- */
+  function playHeader() {
+    var li = levelOf(S.q), lv = LEVELS[li], q = curQ();
+    var done = answeredCount();
+    var pct = Math.max(0, Math.min(100, Math.round(done / TOTAL * 100)));
+    return '<header class="playhead">' +
+        '<div><p class="eyebrow">第 ' + (li + 1) + ' 关 / ' + LEVELS.length + ' · ' + lv.name + '</p>' +
+        '<p class="playname">' + PART_LONG[q.part] + '</p></div>' +
+        '<div class="hudright"><span class="scorepill">⭐ ' + S.score + '</span>' + soundBtn('small') + '</div>' +
+      '</header>' +
+      '<div class="progressrow"><div class="progress"><i style="width:' + pct + '%"></i></div><span class="progressnum">' + done + ' / ' + TOTAL + '</span></div>';
+  }
+
+  /* ---------- question ---------- */
+  function renderQuestion() {
+    var q = curQ();
+    var order = S.orders[S.q];
+    var opts = order.map(function (orig, i) {
+      var o = q.options[orig];
+      return '<button type="button" class="opt' + (q.part === 'rewrite' ? ' long' : '') + '" data-action="choose" data-index="' + i + '">' +
+        '<span class="letter">' + LETTERS[i] + '</span>' +
+        '<span class="otext">' + o.t + '</span>' +
+        '<span class="oarrow">›</span></button>';
+    }).join('');
+    var bank = q.bank ? ' <span class="bank">（' + q.bank + '）</span>' : '';
+    var hint;
+    if (S.hintShown) {
+      hint = '<div class="hintbox"><span class="hintlabel">💡 小提示</span>' + q.hint + '</div>';
+    } else if (S.hintsLeft <= 0) {
+      hint = '<div class="hintused">💡 小提示用完了 · 先想一想再选</div>';
+    } else {
+      hint = '<button type="button" class="hintbtn" data-action="hint">💡 给小提示 <span>还剩 ' + S.hintsLeft + ' 次</span></button>';
+    }
+    var inner = '<div class="playwrap">' + playHeader() +
+      '<section class="qcard">' +
+        '<div class="qmeta"><span class="tag">' + PART_NAME[q.part] + '</span><span class="qnum">第 ' + q.no + ' 题</span></div>' +
+        '<div class="qtext">' + q.stem + bank + '</div>' +
+        '<div class="qinstr">' + q.instruction + '</div>' +
+      '</section>' +
+      '<div class="optionlist">' + opts + '</div>' +
+      '<div class="hintzone">' + hint + '</div>' +
+      '<p class="footnote">选一个你认为正确的答案 · 每道题都有详解</p>' +
+    '</div>';
+    return screen('question', inner);
+  }
+
+  /* ---------- option review ---------- */
+  function optionReview(q, chosenOrig, showLetters) {
+    var seq = showLetters ? (S.orders[S.q] || []).slice() : q.options.map(function (_, i) { return i; });
+    return seq.map(function (orig, di) {
+      var o = q.options[orig];
+      var pre = showLetters ? (LETTERS[di] + '. ') : '';
+      var isChosen = chosenOrig === orig;
+      var badges = '';
+      if (o.ok) badges += '<span class="obadge ok">正确答案</span>';
+      if (isChosen) badges += '<span class="obadge me">你选的</span>';
+      var note = o.ok ? '符合上面的语法点，选它！' : (o.why || '');
+      return '<div class="optcheck ' + (o.ok ? 'good' : 'bad') + '">' +
+        '<span class="ocheck">' + (o.ok ? '✓' : '×') + '</span>' +
+        '<div class="ocbody"><div class="ocline"><b>' + pre + o.t + '</b>' + badges + '</div>' +
+        (note ? '<p>' + note + '</p>' : '') + '</div></div>';
+    }).join('');
+  }
+
+  /* ---------- feedback ---------- */
+  function renderFeedback() {
+    var q = curQ(), r = S.results[S.q] || { ok: false, orig: -1 }, ok = !!r.ok;
+    var bank = q.bank ? ' <span class="bank">（' + q.bank + '）</span>' : '';
+    var alt = q.alt ? '<p class="altnote">' + q.alt + '</p>' : '';
+    var full = q.part === 'fill' ? '<div class="fullsent"><span class="fslabel">完整句子</span><p>' + q.solution + '</p></div>' : '';
+    var nextText = S.q === TOTAL - 1 ? '查看闯关成绩 →' : (((S.q + 1) % PER_LEVEL === 0) ? '完成本关 →' : '下一题 →');
+    var inner = playHeader() +
+      '<section class="resultband ' + (ok ? 'good' : 'bad') + '">' +
+        '<div class="resicon">' + (ok ? '✓' : '!') + '</div>' +
+        '<div class="resbody"><p class="reseyebrow">' + (ok ? '答对了 · +' + POINTS + ' 分' : '读完解析，就能记住') + '</p>' +
+          '<h2>' + (ok ? GOOD_WORDS[S.q % GOOD_WORDS.length] : '差一点点，看看详解') + '</h2>' +
+          '<p class="ressub">' + (ok ? '语法点拿下，保持这个手感！' : '别着急，这道题的答案和语法拆解在下面。') + '</p></div>' +
+        '<div class="respts">' + (ok ? '+' + POINTS : '+0') + '</div>' +
+      '</section>' +
+      '<section class="qcard recap">' +
+        '<div class="qmeta"><span class="tag">' + PART_NAME[q.part] + '</span><span class="qnum">第 ' + q.no + ' 题</span></div>' +
+        '<div class="qtext qtext-recap">' + q.stem + bank + '</div>' +
+        '<div class="qinstr">' + q.instruction + '</div>' +
+      '</section>' +
+      '<div class="answerline"><span class="alabel">正确答案</span><strong>' + q.answer + '</strong></div>' + alt + full +
+      '<section class="expcard">' +
+        '<div class="zh"><span class="zlabel">句意</span><span>' + q.zh + '</span></div>' +
+        '<p class="glabel">语法点</p>' +
+        '<h3 class="gpoint">' + q.point + '</h3>' +
+        '<h4 class="subhead">为什么是这个答案？</h4>' +
+        '<p class="why">' + q.why + '</p>' +
+        '<h4 class="subhead">四个选项，逐个看</h4>' +
+        '<div class="optreview">' + optionReview(q, r.orig, true) + '</div>' +
+        '<div class="memory"><span class="mlabel">🧠 记忆口诀</span>' + q.tip + '</div>' +
+      '</section>' +
+      '<button type="button" class="btn primary nextbtn" data-action="next"><span>' + nextText + '</span></button>' +
+      '<p class="afterfoot">答对 +' + POINTS + ' 分 · 答错也能看详解</p>';
+    return screen('feedback', inner);
+  }
+
+  /* ---------- level summary ---------- */
+  function renderLevel() {
+    var li = levelOf(S.q), lv = LEVELS[li], start = li * PER_LEVEL, end = start + PER_LEVEL;
+    var n = 0;
+    for (var i = start; i < end; i++) if (S.results[i] && S.results[i].ok) n++;
+    var chips = '';
+    var wrongNos = [];
+    for (var j = start; j < end; j++) {
+      var r = S.results[j] || { ok: false };
+      var q = QUESTIONS[j];
+      if (!r.ok) wrongNos.push(q.no);
+      chips += '<div class="lvlchip ' + (r.ok ? 'ok' : 'miss') + '"><span class="lvlno">' + q.no + ' 题</span><span class="lvlmark">' + (r.ok ? '✓' : '×') + '</span></div>';
+    }
+    var isLast = li === LEVELS.length - 1;
+    var note = n === PER_LEVEL
+      ? '这 5 题第一次就做对啦，给自己点个赞！'
+      : ('第 ' + wrongNos.join('、') + ' 题还要再看一眼——点「看本关详解」复习。');
+    var inner = '<div class="playwrap">' + playHeader() +
+      '<section class="levelcard">' +
+        '<div class="levelicon">' + (n === PER_LEVEL ? '🏆' : '🌟') + '</div>' +
+        '<p class="eyebrow">第 ' + (li + 1) + ' 关完成 · ' + lv.name + '</p>' +
+        '<h2>' + (n === PER_LEVEL ? '全对，太厉害了！' : '这一关，拿下！') + '</h2>' +
+        '<p class="levelname">' + PART_LONG[lv.part] + '</p>' +
+        '<div class="lvlchips">' + chips + '</div>' +
+        '<div class="levelnumbers"><div><b>' + n + '</b><span>第一次答对</span></div><div><b>+' + (n * POINTS) + '</b><span>本关得分</span></div></div>' +
+        '<p class="levelnote">' + note + '</p>' +
+        '<button type="button" class="btn primary" data-action="level-next"><span>' + (isLast ? '查看闯关成绩 →' : '进入第 ' + (li + 2) + ' 关 →') + '</span></button>' +
+        '<button type="button" class="btn secondary" data-action="level-manual"><span>📖 看本关详解</span></button>' +
+      '</section>' +
+    '</div>';
+    return screen('level', inner);
+  }
+
+  /* ---------- rating ---------- */
+  function ratingFor(n) {
+    if (n >= TOTAL) return { badge: 'S', title: '满分语法小达人', desc: '30 道题全部答对，语法知识稳稳拿下！' };
+    if (n >= Math.ceil(TOTAL * 0.8)) return { badge: 'A', title: '语法小能手', desc: '大部分语法点都掌握了，把错题再看一遍就更棒。' };
+    if (n >= Math.ceil(TOTAL * 0.5)) return { badge: 'B', title: '进步小星星', desc: '已经掌握一半以上，看看详解，下一轮会更顺。' };
+    return { badge: 'C', title: '勇敢挑战者', desc: '第一次接触没关系，翻开详解手册，再来一轮吧。' };
+  }
+  function ringStyle(pct) {
+    var p = Math.max(0, Math.min(100, pct));
+    return 'background:conic-gradient(#178875 0% ' + p + '%, #e7dcc7 ' + p + '% 100%)';
+  }
+
+  /* ---------- final report ---------- */
+  function renderFinal() {
+    var cc = correctCount(), maxScore = TOTAL * POINTS, pct = Math.round(cc / TOTAL * 100), rt = ratingFor(cc);
+    var celebratory = cc >= Math.ceil(TOTAL * 0.8);
+    var finalTitle = celebratory ? '闯关成功！' : '闯关完成！';
+    var finalEyebrow = celebratory ? 'ALL CLEAR · 全部 6 关通过' : 'ALL DONE · 全部 6 关完成';
+    var usedHints = Math.max(0, START_HINTS - S.hintsLeft);
+    var wrong = wrongIndices();
+    var wrongChips = wrong.map(function (i) {
+      var q = QUESTIONS[i];
+      return '<span class="wrongchip">' + (q.part === 'fill' ? '词形' : '句型') + ' 第 ' + q.no + ' 题</span>';
+    }).join('');
+    var review = wrong.length
+      ? '<div class="reviewbox"><div class="rbhead"><span>📕</span><b>错题回看</b><span class="rbcount">' + wrong.length + ' 题</span></div>' +
+          '<div class="wrongchips">' + wrongChips + '</div>' +
+          '<button type="button" class="btn secondary" data-action="manual-wrong"><span>看错题详解 →</span></button></div>'
+      : '<div class="perfectbox">✨ <b>全对！</b> 没有错题，这就是认真读题的力量。</div>';
+    var inner = '<div class="topline"><div class="brand"><span class="brandmark">★</span><span>闯关报告 · 语法闯关岛</span></div>' + soundBtn('') + '</div>' +
+      '<div class="finalhero">' +
+        '<span class="fstar fs1">✦</span><span class="fstar fs2">✦</span><span class="fstar fs3">✦</span><span class="fstar fs4">✦</span>' +
+        heroTag('finalmascot') +
+      '</div>' +
+      '<p class="finaleyebrow">' + finalEyebrow + '</p>' +
+      '<h1 class="finaltitle">' + finalTitle + '</h1>' +
+      '<p class="finalsub">30 道题全部练过啦，语法小精灵为你鼓掌。</p>' +
+      '<div class="scoreboard">' +
+        '<div class="ring" style="' + ringStyle(pct) + '"><div class="ringin"><span>得分</span><strong>' + S.score + '</strong><span>/ ' + maxScore + '</span></div></div>' +
+        '<div class="finlist">' +
+          '<div class="finitem"><span>答对</span><strong>' + cc + '<small> / ' + TOTAL + '</small></strong></div>' +
+          '<div class="finitem"><span>正确率</span><strong>' + pct + '%</strong></div>' +
+          '<div class="finitem"><span>最高连对</span><strong>' + S.bestStreak + '<small> 题</small></strong></div>' +
+          '<div class="finitem"><span>小提示用掉</span><strong>' + usedHints + '<small> 次</small></strong></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="ratingbar"><span class="ratingbadge">' + rt.badge + '</span><div><p class="rlabel">本次评级</p><h3>' + rt.title + '</h3><p>' + rt.desc + '</p></div></div>' +
+      review +
+      '<div class="finalactions">' +
+        '<button type="button" class="btn primary" data-action="restart"><span>再闯一次</span><span class="btn-arrow">→</span></button>' +
+        '<button type="button" class="btn secondary" data-action="manual" data-tab="fill"><span>📖 查看完整答案详解</span></button>' +
+        '<button type="button" class="textbtn" data-action="home">回到首页</button>' +
+      '</div>';
+    return screen('final', inner);
+  }
+
+  /* ---------- manual ---------- */
+  function manualCard(q, idx) {
+    var alt = q.alt ? '<p class="malt">' + q.alt + '</p>' : '';
+    var full = q.part === 'fill' ? '<p class="mfull">完整句子：' + q.solution + '</p>' : '';
+    return '<details class="mcard" id="mcard-' + idx + '">' +
+      '<summary>' +
+        '<span class="mnum">' + q.no + '</span>' +
+        '<span class="msumtext"><span class="mlabel">' + PART_NAME[q.part] + ' · ' + q.instruction + '</span>' +
+          '<span class="mqtext">' + q.stem + (q.bank ? ' <span class="bank">（' + q.bank + '）</span>' : '') + '</span></span>' +
+        '<span class="mchev">⌄</span>' +
+      '</summary>' +
+      '<div class="mbody">' +
+        '<div class="manswer"><span>正确答案</span><strong>' + q.answer + '</strong></div>' + alt + full +
+        '<p class="mzh">句意：' + q.zh + '</p>' +
+        '<div class="mblock"><h3>语法点</h3><p class="mpoint">' + q.point + '</p><p>' + q.why + '</p></div>' +
+        '<div class="mblock"><h3>选项分析</h3><div class="optreview">' + optionReview(q, undefined, false) + '</div></div>' +
+        '<div class="mmemory"><b>🧠 记忆口诀</b>' + q.tip + '</div>' +
+        '<p class="mhintline">💡 思路提示：' + q.hint + '</p>' +
+      '</div>' +
+    '</details>';
+  }
+
+  function renderManual() {
+    var counts = { fill: 0, rewrite: 0 };
+    for (var i = 0; i < TOTAL; i++) if (QUESTIONS[i].part === 'fill') counts.fill++; else counts.rewrite++;
+    var wrong = wrongIndices();
+    var tab = S.manualTab;
+    var list = [];
+    for (var j = 0; j < TOTAL; j++) {
+      if (tab === 'fill' && QUESTIONS[j].part === 'fill') list.push(j);
+      if (tab === 'rewrite' && QUESTIONS[j].part === 'rewrite') list.push(j);
+      if (tab === 'wrong' && S.results[j] && !S.results[j].ok) list.push(j);
+    }
+    var body;
+    if (list.length) {
+      body = '<div class="mlist">' + list.map(function (qi) { return manualCard(QUESTIONS[qi], qi); }).join('') + '</div>';
+    } else {
+      var ei = tab === 'wrong' ? '📕' : '📖';
+      var et = tab === 'wrong' ? '还没有错题' : '没有找到题目';
+      var ep = tab === 'wrong' ? '完成了题目之后，答错的题会自动收集到这里。' : '先回到第一题开始练习吧。';
+      body = '<div class="emptybox"><span class="eicon">' + ei + '</span><h3>' + et + '</h3><p>' + ep + '</p></div>';
+    }
+    var tools = list.length
+      ? '<span class="mtools"><button type="button" data-action="expand-all">全部展开</button><button type="button" data-action="collapse-all">全部收起</button></span>'
+      : '';
+    var startBtn = S.manualReturn === 'home'
+      ? '<button type="button" class="btn primary manualstart" data-action="start"><span>开始闯关 →</span></button>'
+      : '';
+    var noteLine = tab === 'wrong'
+      ? (list.length ? '错题专练 · 逐题回看' : '错题会自动收集')
+      : '答案 · 语法点 · 选项分析 · 口诀';
+    var inner = '<div class="manualhead">' +
+        '<button type="button" class="iconbtn small" data-action="manual-back" aria-label="返回">←</button>' +
+        '<div class="manualtitlewrap"><p class="eyebrow">30 题 · 逐题拆解</p><h1 class="manualh1">答案详解手册</h1></div>' +
+        '<span class="manualbadge">📖</span>' +
+      '</div>' +
+      '<div class="mtabs">' +
+        '<button type="button" class="mtab' + (tab === 'fill' ? ' active' : '') + '" data-action="manual-tab" data-tab="fill">一 · 词形填空<small>' + counts.fill + ' 题</small></button>' +
+        '<button type="button" class="mtab' + (tab === 'rewrite' ? ' active' : '') + '" data-action="manual-tab" data-tab="rewrite">二 · 句型改写<small>' + counts.rewrite + ' 题</small></button>' +
+        '<button type="button" class="mtab' + (tab === 'wrong' ? ' active' : '') + '" data-action="manual-tab" data-tab="wrong">错题本<small>' + wrong.length + ' 题</small></button>' +
+      '</div>' +
+      '<div class="mhintrow"><span class="mnote">' + noteLine + '</span>' + tools + '</div>' +
+      body + startBtn +
+      '<p class="manualfoot">每道题都配：语法点 / 为什么 / 选项分析 / 记忆口诀</p>';
+    return screen('manual', inner);
+  }
+
+  /* ---------- state transitions ---------- */
+  function syncPhase() {
+    if (S.finished) S.phase = 'won';
+    else if (S.started) S.phase = 'playing';
+    else S.phase = 'title';
+  }
+  function postPhase() {
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ source: 'dsh-game-studio', type: 'state', phase: S.phase, score: S.score }, '*');
+      }
+    } catch (e) {}
+  }
+  function render() {
+    syncPhase();
+    if (!app) return;
+    if (S.screen === 'home') app.innerHTML = renderHome();
+    else if (S.screen === 'question') app.innerHTML = renderQuestion();
+    else if (S.screen === 'feedback') app.innerHTML = renderFeedback();
+    else if (S.screen === 'level') app.innerHTML = renderLevel();
+    else if (S.screen === 'final') app.innerHTML = renderFinal();
+    else if (S.screen === 'manual') app.innerHTML = renderManual();
+    else app.innerHTML = renderHome();
+    document.body.setAttribute('data-screen', S.screen);
+    postPhase();
+  }
+  function scrollTop() {
+    try { window.scrollTo(0, 0); } catch (e) {}
+  }
+  function startGame() {
+    S.started = true; S.finished = false; S.phase = 'playing';
+    S.q = 0; S.score = 0; S.hintsLeft = START_HINTS; S.hintShown = false;
+    for (var i = 0; i < TOTAL; i++) S.results[i] = null;
+    S.orders = QUESTIONS.map(function (q) { return shuffled(q.options.length); });
+    S.streak = 0; S.bestStreak = 0;
+    S.screen = 'question'; S.manualAnchor = null;
+    ensureAudio();
+    render(); scrollTop();
+    sfx('start');
+  }
+  function choose(i) {
+    if (S.screen !== 'question') return;
+    var order = S.orders[S.q];
+    if (!order || typeof order[i] !== 'number') return;
+    var q = curQ(), orig = order[i];
+    var ok = !!q.options[orig].ok;
+    S.results[S.q] = { orig: orig, ok: ok };
+    if (ok) {
+      S.score += POINTS; S.streak++;
+      if (S.streak > S.bestStreak) S.bestStreak = S.streak;
+    } else {
+      S.streak = 0;
+    }
+    S.hintShown = false;
+    S.screen = 'feedback';
+    render(); scrollTop();
+    sfx(ok ? 'correct' : 'wrong');
+  }
+  function goNext() {
+    if (S.screen !== 'feedback') return;
+    if ((S.q + 1) % PER_LEVEL === 0) {
+      S.screen = 'level'; S.hintShown = false;
+      render(); scrollTop();
+      return;
+    }
+    S.q++; S.hintShown = false; S.screen = 'question';
+    render(); scrollTop();
+  }
+  function levelContinue() {
+    if (S.screen !== 'level') return;
+    if (S.q === TOTAL - 1) { finishGame(); return; }
+    S.q++; S.hintShown = false; S.screen = 'question';
+    render(); scrollTop();
+  }
+  function finishGame() {
+    S.finished = true; S.screen = 'final'; S.hintShown = false;
+    render(); scrollTop();
+    sfx('win');
+  }
+  function goHome() {
+    S.screen = 'home'; S.started = false; S.finished = false; S.hintShown = false; S.manualAnchor = null;
+    render(); scrollTop();
+  }
+  function useHint() {
+    if (S.screen !== 'question' || S.hintShown || S.hintsLeft <= 0) return;
+    S.hintsLeft--; S.hintShown = true;
+    sfx('hint'); render();
+    var box = document.querySelector('.hintbox');
+    if (box && box.scrollIntoView) { try { box.scrollIntoView({ block: 'nearest' }); } catch (e) {} }
+  }
+  function openManual(tab, anchor) {
+    if (S.screen !== 'manual') S.manualReturn = S.screen;
+    S.manualTab = tab || 'fill';
+    S.manualAnchor = (typeof anchor === 'number') ? anchor : null;
+    S.screen = 'manual';
+    render(); scrollTop();
+    if (S.manualAnchor !== null) {
+      var target = S.manualAnchor;
+      S.manualAnchor = null;
+      window.setTimeout(function () {
+        var card = document.getElementById('mcard-' + target);
+        if (card) { card.open = true; card.scrollIntoView({ block: 'start' }); }
+      }, 80);
+    }
+  }
+  function backFromManual() {
+    S.screen = S.manualReturn || 'home'; S.manualAnchor = null;
+    render(); scrollTop();
+  }
+  function setAllDetails(open) {
+    var all = document.querySelectorAll('details.mcard');
+    for (var i = 0; i < all.length; i++) all[i].open = open;
+  }
+  function toggleSound() {
+    S.muted = !S.muted;
+    try { localStorage.setItem('grammar-quest-muted', S.muted ? '1' : '0'); } catch (e) {}
+    var all = document.querySelectorAll('.soundbtn');
+    for (var i = 0; i < all.length; i++) {
+      all[i].textContent = S.muted ? '🔇' : '🔊';
+      all[i].setAttribute('aria-label', S.muted ? '打开声音' : '关闭声音');
+    }
+    if (!S.muted) { ensureAudio(); tone(880, 0.06, 0.03, 'sine', 0); }
+  }
+
+  /* ---------- events ---------- */
+  function handleAction(action, t) {
+    if (action === 'start' || action === 'restart') { startGame(); return; }
+    if (action === 'choose') { choose(Number(t.getAttribute('data-index'))); return; }
+    if (action === 'hint') { useHint(); return; }
+    if (action === 'next') { goNext(); return; }
+    if (action === 'level-next') { levelContinue(); return; }
+    if (action === 'manual') { openManual(t.getAttribute('data-tab') || 'fill'); return; }
+    if (action === 'manual-wrong') { openManual('wrong'); return; }
+    if (action === 'level-manual') {
+      var li = levelOf(S.q);
+      openManual(LEVELS[li].part, li * PER_LEVEL);
+      return;
+    }
+    if (action === 'manual-tab') { S.manualTab = t.getAttribute('data-tab') || 'fill'; S.manualAnchor = null; render(); scrollTop(); sfx('tab'); return; }
+    if (action === 'manual-back') { backFromManual(); return; }
+    if (action === 'expand-all') { setAllDetails(true); return; }
+    if (action === 'collapse-all') { setAllDetails(false); return; }
+    if (action === 'home') { goHome(); return; }
+    if (action === 'sound') { toggleSound(); return; }
+  }
+
+  document.addEventListener('click', function (e) {
+    ensureAudio();
+    var t = (e.target && e.target.closest) ? e.target.closest('[data-action]') : null;
+    if (t) { handleAction(t.getAttribute('data-action'), t); return; }
+    if (S.screen === 'home') startGame();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.defaultPrevented) return;
+    if (S.screen === 'question' && e.key >= '1' && e.key <= '4') {
+      e.preventDefault(); choose(Number(e.key) - 1); return;
+    }
+    if (e.key === 'Enter') {
+      var tgt = e.target;
+      var onButton = !!(tgt && tgt.closest && tgt.closest('button'));
+      if (onButton) return;
+      if (S.screen === 'home') { startGame(); return; }
+      if (S.screen === 'feedback') { goNext(); return; }
+      if (S.screen === 'level') { levelContinue(); return; }
+    }
+  });
+
+  /* ---------- host introspection ---------- */
+  window.__gameState = function () {
+    return {
+      phase: S.phase,
+      score: S.score,
+      hearts: S.hintsLeft,
+      fps: Math.round(S.fps || 60),
+      hero: { x: 80, y: 150 },
+      heroOnScreen: true,
+      pickups: [],
+      enemies: [],
+      world: { w: 390, h: 844 },
+      screen: S.screen,
+      question: Math.min(TOTAL, S.q + 1),
+      total: TOTAL,
+      answered: answeredCount(),
+      correct: correctCount()
+    };
+  };
+
+  window.__autoplay = function (state) {
+    var stopHere = !!(AUTO_STOP_SCREEN && S.screen === AUTO_STOP_SCREEN && (!AUTO_STOP_AT || S.q + 1 === AUTO_STOP_AT));
+    if (stopHere) {
+      if (AUTO_SCROLL_BOTTOM) {
+        try { window.scrollTo(0, Math.max(document.body.scrollHeight, document.documentElement.scrollHeight)); } catch (e) {}
+      }
+      return;
+    }
+    if (AUTO_DELAY > 0) {
+      var now = Date.now();
+      if (now - S.lastAutoAt < AUTO_DELAY) return;
+      S.lastAutoAt = now;
+    }
+    if (S.screen === 'home') { startGame(); return; }
+    if (S.screen === 'question') {
+      var q = curQ(), order = S.orders[S.q];
+      for (var i = 0; i < order.length; i++) {
+        var opt = q.options[order[i]];
+        if (AUTO_PICK_WRONG ? !opt.ok : opt.ok) { choose(i); return; }
+      }
+    }
+    if (S.screen === 'feedback') { goNext(); return; }
+    if (S.screen === 'level') { levelContinue(); return; }
+  };
+
+  var art = new Image();
+  var artLoaded = false;
+  var rendersSent = false;
+  art.onload = function () { artLoaded = true; sendRenders(); };
+  art.onerror = function () { sendRenders(); };
+  function sendRenders() {
+    if (rendersSent) return;
+    rendersSent = true;
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ source: 'dsh-game-studio', type: 'renders', renders: window.__renderSlots(256) }, '*');
+      }
+    } catch (e) {}
+  }
+  window.__renderSlots = function (size) {
+    size = size || 256;
+    if (!artLoaded) return {};
+    var c = document.createElement('canvas'); c.width = size; c.height = size;
+    var g = c.getContext('2d');
+    g.drawImage(art, 0, 0, size, size);
+    return { hero: c.toDataURL('image/png') };
+  };
+
+  function postError(message) {
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({ source: 'dsh-game-studio', type: 'error', message: String(message).slice(0, 300) }, '*');
+      }
+    } catch (e) {}
+  }
+  window.addEventListener('error', function (e) { postError(e && e.message ? e.message : 'Unknown error'); });
+  window.addEventListener('unhandledrejection', function (e) {
+    postError((e && e.reason && e.reason.message) ? e.reason.message : String(e && e.reason));
+  });
+
+  /* ---------- boot + fps ---------- */
+  document.documentElement.classList.add('quiz-mode');
+  document.body.classList.add('quiz-mode');
+  var oldCanvas = document.getElementById('game');
+  if (oldCanvas) oldCanvas.style.display = 'none';
+  var styleEl = document.createElement('style');
+  styleEl.id = 'grammar-quest-style';
+  styleEl.textContent = CSS;
+  document.head.appendChild(styleEl);
+  app = document.createElement('div');
+  app.id = 'app';
+  document.body.appendChild(app);
+  try { S.muted = localStorage.getItem('grammar-quest-muted') === '1'; } catch (e) {}
+  art.src = HERO_SRC;
+  if (START_SCREEN_RULE === 'manual') {
+    S.screen = 'manual'; S.manualTab = START_MANUAL_TAB; S.manualReturn = 'home';
+  }
+  render();
+  if (S.screen === 'manual' && START_MANUAL_OPEN) setAllDetails(true);
+  requestAnimationFrame(function firstFrame() { artLoaded = art.complete && art.naturalWidth > 0 ? true : artLoaded; requestAnimationFrame(frame); });
+
+  var fpsFrames = 0, fpsStart = 0;
+  function frame(now) {
+    fpsFrames++;
+    if (!fpsStart) fpsStart = now;
+    var elapsed = now - fpsStart;
+    if (elapsed >= 500) {
+      S.fps = Math.round(fpsFrames * 1000 / elapsed);
+      fpsFrames = 0; fpsStart = now;
+    }
+    requestAnimationFrame(frame);
+  }
+})();</script>
+</body></html>
